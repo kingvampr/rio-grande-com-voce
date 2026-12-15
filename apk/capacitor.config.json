@@ -1,0 +1,8 @@
+{
+  "appId": "br.com.riograndecomvoce",
+  "appName": "Rio Grande com você",
+  "webDir": "www",
+  "server": { "hostname": "riograndecomvoce.app", "androidScheme": "https" },
+  "plugins": { "CapacitorHttp": { "enabled": true } },
+  "android": { "allowMixedContent": false }
+}

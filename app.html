@@ -1,0 +1,1726 @@
+<title>Rio Grande com você</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow:wght@400;500;600;700&family=Chakra+Petch:wght@500;600;700&display=swap">
+<style>/* Leaflet 1.9.4 (BSD-2) */.leaflet-pane,.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-tile-container,.leaflet-pane > svg,.leaflet-pane > canvas,.leaflet-zoom-box,.leaflet-image-layer,.leaflet-layer{position:absolute;left:0;top:0;}.leaflet-container{overflow:hidden;}.leaflet-tile,.leaflet-marker-icon,.leaflet-marker-shadow{-webkit-user-select:none;-moz-user-select:none;user-select:none;-webkit-user-drag:none;}.leaflet-tile::selection{background:transparent;}.leaflet-safari .leaflet-tile{image-rendering:-webkit-optimize-contrast;}.leaflet-safari .leaflet-tile-container{width:1600px;height:1600px;-webkit-transform-origin:0 0;}.leaflet-marker-icon,.leaflet-marker-shadow{display:block;}.leaflet-container .leaflet-overlay-pane svg{max-width:none !important;max-height:none !important;}.leaflet-container .leaflet-marker-pane img,.leaflet-container .leaflet-shadow-pane img,.leaflet-container .leaflet-tile-pane img,.leaflet-container img.leaflet-image-layer,.leaflet-container .leaflet-tile{max-width:none !important;max-height:none !important;width:auto;padding:0;}.leaflet-container img.leaflet-tile{mix-blend-mode:plus-lighter;}.leaflet-container.leaflet-touch-zoom{-ms-touch-action:pan-x pan-y;touch-action:pan-x pan-y;}.leaflet-container.leaflet-touch-drag{-ms-touch-action:pinch-zoom;touch-action:none;touch-action:pinch-zoom;}.leaflet-container.leaflet-touch-drag.leaflet-touch-zoom{-ms-touch-action:none;touch-action:none;}.leaflet-container{-webkit-tap-highlight-color:transparent;}.leaflet-container a{-webkit-tap-highlight-color:rgba(51,181,229,0.4);}.leaflet-tile{filter:inherit;visibility:hidden;}.leaflet-tile-loaded{visibility:inherit;}.leaflet-zoom-box{width:0;height:0;-moz-box-sizing:border-box;box-sizing:border-box;z-index:800;}.leaflet-overlay-pane svg{-moz-user-select:none;}.leaflet-pane{z-index:400;}.leaflet-tile-pane{z-index:200;}.leaflet-overlay-pane{z-index:400;}.leaflet-shadow-pane{z-index:500;}.leaflet-marker-pane{z-index:600;}.leaflet-tooltip-pane{z-index:650;}.leaflet-popup-pane{z-index:700;}.leaflet-map-pane canvas{z-index:100;}.leaflet-map-pane svg{z-index:200;}.leaflet-vml-shape{width:1px;height:1px;}.lvml{behavior:url(#default#VML);display:inline-block;position:absolute;}.leaflet-control{position:relative;z-index:800;pointer-events:visiblePainted;pointer-events:auto;}.leaflet-top,.leaflet-bottom{position:absolute;z-index:1000;pointer-events:none;}.leaflet-top{top:0;}.leaflet-right{right:0;}.leaflet-bottom{bottom:0;}.leaflet-left{left:0;}.leaflet-control{float:left;clear:both;}.leaflet-right .leaflet-control{float:right;}.leaflet-top .leaflet-control{margin-top:10px;}.leaflet-bottom .leaflet-control{margin-bottom:10px;}.leaflet-left .leaflet-control{margin-left:10px;}.leaflet-right .leaflet-control{margin-right:10px;}.leaflet-fade-anim .leaflet-popup{opacity:0;-webkit-transition:opacity 0.2s linear;-moz-transition:opacity 0.2s linear;transition:opacity 0.2s linear;}.leaflet-fade-anim .leaflet-map-pane .leaflet-popup{opacity:1;}.leaflet-zoom-animated{-webkit-transform-origin:0 0;-ms-transform-origin:0 0;transform-origin:0 0;}svg.leaflet-zoom-animated{will-change:transform;}.leaflet-zoom-anim .leaflet-zoom-animated{-webkit-transition:-webkit-transform 0.25s cubic-bezier(0,0,0.25,1);-moz-transition:-moz-transform 0.25s cubic-bezier(0,0,0.25,1);transition:transform 0.25s cubic-bezier(0,0,0.25,1);}.leaflet-zoom-anim .leaflet-tile,.leaflet-pan-anim .leaflet-tile{-webkit-transition:none;-moz-transition:none;transition:none;}.leaflet-zoom-anim .leaflet-zoom-hide{visibility:hidden;}.leaflet-interactive{cursor:pointer;}.leaflet-grab{cursor:-webkit-grab;cursor:-moz-grab;cursor:grab;}.leaflet-crosshair,.leaflet-crosshair .leaflet-interactive{cursor:crosshair;}.leaflet-popup-pane,.leaflet-control{cursor:auto;}.leaflet-dragging .leaflet-grab,.leaflet-dragging .leaflet-grab .leaflet-interactive,.leaflet-dragging .leaflet-marker-draggable{cursor:move;cursor:-webkit-grabbing;cursor:-moz-grabbing;cursor:grabbing;}.leaflet-marker-icon,.leaflet-marker-shadow,.leaflet-image-layer,.leaflet-pane > svg path,.leaflet-tile-container{pointer-events:none;}.leaflet-marker-icon.leaflet-interactive,.leaflet-image-layer.leaflet-interactive,.leaflet-pane > svg path.leaflet-interactive,svg.leaflet-image-layer.leaflet-interactive path{pointer-events:visiblePainted;pointer-events:auto;}.leaflet-container{background:#ddd;outline-offset:1px;}.leaflet-container a{color:#0078A8;}.leaflet-zoom-box{border:2px dotted #38f;background:rgba(255,255,255,0.5);}.leaflet-container{font-family:"Helvetica Neue",Arial,Helvetica,sans-serif;font-size:12px;font-size:0.75rem;line-height:1.5;}.leaflet-bar{box-shadow:0 1px 5px rgba(0,0,0,0.65);border-radius:4px;}.leaflet-bar a{background-color:#fff;border-bottom:1px solid #ccc;width:26px;height:26px;line-height:26px;display:block;text-align:center;text-decoration:none;color:black;}.leaflet-bar a,.leaflet-control-layers-toggle{background-position:50% 50%;background-repeat:no-repeat;display:block;}.leaflet-bar a:hover,.leaflet-bar a:focus{background-color:#f4f4f4;}.leaflet-bar a:first-child{border-top-left-radius:4px;border-top-right-radius:4px;}.leaflet-bar a:last-child{border-bottom-left-radius:4px;border-bottom-right-radius:4px;border-bottom:none;}.leaflet-bar a.leaflet-disabled{cursor:default;background-color:#f4f4f4;color:#bbb;}.leaflet-touch .leaflet-bar a{width:30px;height:30px;line-height:30px;}.leaflet-touch .leaflet-bar a:first-child{border-top-left-radius:2px;border-top-right-radius:2px;}.leaflet-touch .leaflet-bar a:last-child{border-bottom-left-radius:2px;border-bottom-right-radius:2px;}.leaflet-control-zoom-in,.leaflet-control-zoom-out{font:bold 18px 'Lucida Console',Monaco,monospace;text-indent:1px;}.leaflet-touch .leaflet-control-zoom-in,.leaflet-touch .leaflet-control-zoom-out{font-size:22px;}.leaflet-control-layers{box-shadow:0 1px 5px rgba(0,0,0,0.4);background:#fff;border-radius:5px;}.leaflet-control-layers-toggle{background-image:url(images/layers.png);width:36px;height:36px;}.leaflet-retina .leaflet-control-layers-toggle{background-image:url(images/layers-2x.png);background-size:26px 26px;}.leaflet-touch .leaflet-control-layers-toggle{width:44px;height:44px;}.leaflet-control-layers .leaflet-control-layers-list,.leaflet-control-layers-expanded .leaflet-control-layers-toggle{display:none;}.leaflet-control-layers-expanded .leaflet-control-layers-list{display:block;position:relative;}.leaflet-control-layers-expanded{padding:6px 10px 6px 6px;color:#333;background:#fff;}.leaflet-control-layers-scrollbar{overflow-y:scroll;overflow-x:hidden;padding-right:5px;}.leaflet-control-layers-selector{margin-top:2px;position:relative;top:1px;}.leaflet-control-layers label{display:block;font-size:13px;font-size:1.08333em;}.leaflet-control-layers-separator{height:0;border-top:1px solid #ddd;margin:5px -10px 5px -6px;}.leaflet-default-icon-path{background-image:url(images/marker-icon.png);}.leaflet-container .leaflet-control-attribution{background:#fff;background:rgba(255,255,255,0.8);margin:0;}.leaflet-control-attribution,.leaflet-control-scale-line{padding:0 5px;color:#333;line-height:1.4;}.leaflet-control-attribution a{text-decoration:none;}.leaflet-control-attribution a:hover,.leaflet-control-attribution a:focus{text-decoration:underline;}.leaflet-attribution-flag{display:inline !important;vertical-align:baseline !important;width:1em;height:0.6669em;}.leaflet-left .leaflet-control-scale{margin-left:5px;}.leaflet-bottom .leaflet-control-scale{margin-bottom:5px;}.leaflet-control-scale-line{border:2px solid #777;border-top:none;line-height:1.1;padding:2px 5px 1px;white-space:nowrap;-moz-box-sizing:border-box;box-sizing:border-box;background:rgba(255,255,255,0.8);text-shadow:1px 1px #fff;}.leaflet-control-scale-line:not(:first-child){border-top:2px solid #777;border-bottom:none;margin-top:-2px;}.leaflet-control-scale-line:not(:first-child):not(:last-child){border-bottom:2px solid #777;}.leaflet-touch .leaflet-control-attribution,.leaflet-touch .leaflet-control-layers,.leaflet-touch .leaflet-bar{box-shadow:none;}.leaflet-touch .leaflet-control-layers,.leaflet-touch .leaflet-bar{border:2px solid rgba(0,0,0,0.2);background-clip:padding-box;}.leaflet-popup{position:absolute;text-align:center;margin-bottom:20px;}.leaflet-popup-content-wrapper{padding:1px;text-align:left;border-radius:12px;}.leaflet-popup-content{margin:13px 24px 13px 20px;line-height:1.3;font-size:13px;font-size:1.08333em;min-height:1px;}.leaflet-popup-content p{margin:17px 0;margin:1.3em 0;}.leaflet-popup-tip-container{width:40px;height:20px;position:absolute;left:50%;margin-top:-1px;margin-left:-20px;overflow:hidden;pointer-events:none;}.leaflet-popup-tip{width:17px;height:17px;padding:1px;margin:-10px auto 0;pointer-events:auto;-webkit-transform:rotate(45deg);-moz-transform:rotate(45deg);-ms-transform:rotate(45deg);transform:rotate(45deg);}.leaflet-popup-content-wrapper,.leaflet-popup-tip{background:white;color:#333;box-shadow:0 3px 14px rgba(0,0,0,0.4);}.leaflet-container a.leaflet-popup-close-button{position:absolute;top:0;right:0;border:none;text-align:center;width:24px;height:24px;font:16px/24px Tahoma,Verdana,sans-serif;color:#757575;text-decoration:none;background:transparent;}.leaflet-container a.leaflet-popup-close-button:hover,.leaflet-container a.leaflet-popup-close-button:focus{color:#585858;}.leaflet-popup-scrolled{overflow:auto;}.leaflet-oldie .leaflet-popup-content-wrapper{-ms-zoom:1;}.leaflet-oldie .leaflet-popup-tip{width:24px;margin:0 auto;-ms-filter:"progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678,M12=0.70710678,M21=-0.70710678,M22=0.70710678)";filter:progid:DXImageTransform.Microsoft.Matrix(M11=0.70710678,M12=0.70710678,M21=-0.70710678,M22=0.70710678);}.leaflet-oldie .leaflet-control-zoom,.leaflet-oldie .leaflet-control-layers,.leaflet-oldie .leaflet-popup-content-wrapper,.leaflet-oldie .leaflet-popup-tip{border:1px solid #999;}.leaflet-div-icon{background:#fff;border:1px solid #666;}.leaflet-tooltip{position:absolute;padding:6px;background-color:#fff;border:1px solid #fff;border-radius:3px;color:#222;white-space:nowrap;-webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;pointer-events:none;box-shadow:0 1px 3px rgba(0,0,0,0.4);}.leaflet-tooltip.leaflet-interactive{cursor:pointer;pointer-events:auto;}.leaflet-tooltip-top:before,.leaflet-tooltip-bottom:before,.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{position:absolute;pointer-events:none;border:6px solid transparent;background:transparent;content:"";}.leaflet-tooltip-bottom{margin-top:6px;}.leaflet-tooltip-top{margin-top:-6px;}.leaflet-tooltip-bottom:before,.leaflet-tooltip-top:before{left:50%;margin-left:-6px;}.leaflet-tooltip-top:before{bottom:0;margin-bottom:-12px;border-top-color:#fff;}.leaflet-tooltip-bottom:before{top:0;margin-top:-12px;margin-left:-6px;border-bottom-color:#fff;}.leaflet-tooltip-left{margin-left:-6px;}.leaflet-tooltip-right{margin-left:6px;}.leaflet-tooltip-left:before,.leaflet-tooltip-right:before{top:50%;margin-top:-6px;}.leaflet-tooltip-left:before{right:0;margin-right:-12px;border-left-color:#fff;}.leaflet-tooltip-right:before{left:0;margin-left:-12px;border-right-color:#fff;}@media print{.leaflet-control{-webkit-print-color-adjust:exact;print-color-adjust:exact;}}</style>
+<style>
+/* Layout: HUD de jogo — telas roláveis por baixo de uma doca flutuante; o mapa ocupa a tela inteira com painéis por cima. */
+:root {
+  --bg: #070b14; --bg-glow: rgb(255 210 31 / .07);
+  --panel: #101828; --panel-2: #162135; --glass: rgb(12 19 33 / .86);
+  --ink: #eaf0f8; --muted: #8b99af; --line: #223049; --line-2: #2c3d5c;
+  --sign: #ffd21f; --sign-ink: #1a1400;
+  --live: #38e1c6; --you: #4c9dff;
+  --l1: #2fc3cf; --l2: #ff8a4c; --l3: #7ddc5a; --l4: #ff6fb5; --l5: #6ea8ff; --emb: #ff6161;
+  --ok: #4fd98a; --warn: #ffb020; --bad: #ff5d5d;
+  --c-festa: #ffd21f; --c-pref: #4c9dff; --c-cult: #b893ff; --c-esp: #4fd98a;
+  --shadow: 0 0 0 1px rgb(255 255 255 / .03), 0 12px 32px rgb(0 0 0 / .38);
+  --f-body: "Barlow", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  --f-hud: "Chakra Petch", "Barlow", system-ui, sans-serif;
+  --dock-h: 66px;
+  color-scheme: dark;
+}
+@media (prefers-color-scheme: light) {
+  :root:not([data-theme="dark"]) {
+    --bg: #edf1f7; --bg-glow: rgb(245 196 0 / .12);
+    --panel: #ffffff; --panel-2: #f4f7fb; --glass: rgb(255 255 255 / .9);
+    --ink: #0b1424; --muted: #5a6880; --line: #d8e0eb; --line-2: #c5d0df;
+    --sign: #f5c400; --sign-ink: #1a1400; --live: #0d9b86; --you: #1a6dff;
+    --l1: #0b7a85; --l2: #c4470f; --l3: #2f7d12; --l4: #c2185b; --l5: #1c5fd1; --emb: #c62828;
+    --ok: #178a45; --warn: #a86400; --bad: #c62828;
+    --c-festa: #c99a00; --c-pref: #1a6dff; --c-cult: #7b4fd6; --c-esp: #178a45;
+    --shadow: 0 1px 2px rgb(11 20 36 / .06), 0 8px 24px rgb(11 20 36 / .08);
+    color-scheme: light;
+  }
+}
+:root[data-theme="light"] {
+  --bg: #edf1f7; --bg-glow: rgb(245 196 0 / .12);
+  --panel: #ffffff; --panel-2: #f4f7fb; --glass: rgb(255 255 255 / .9);
+  --ink: #0b1424; --muted: #5a6880; --line: #d8e0eb; --line-2: #c5d0df;
+  --sign: #f5c400; --sign-ink: #1a1400; --live: #0d9b86; --you: #1a6dff;
+  --l1: #0b7a85; --l2: #c4470f; --l3: #2f7d12; --l4: #c2185b; --l5: #1c5fd1; --emb: #c62828;
+  --ok: #178a45; --warn: #a86400; --bad: #c62828;
+  --c-festa: #c99a00; --c-pref: #1a6dff; --c-cult: #7b4fd6; --c-esp: #178a45;
+  --shadow: 0 1px 2px rgb(11 20 36 / .06), 0 8px 24px rgb(11 20 36 / .08);
+  color-scheme: light;
+}
+
+html { box-sizing: border-box; }
+*, *::before, *::after { box-sizing: inherit; }
+html, body { height: 100%; }
+body {
+  margin: 0; background: var(--bg); color: var(--ink); font-family: var(--f-body); font-size: 16px;
+  -webkit-tap-highlight-color: transparent; overflow: hidden; -webkit-font-smoothing: antialiased;
+}
+button { font: inherit; color: inherit; cursor: pointer; }
+:focus-visible { outline: 2px solid var(--sign); outline-offset: 2px; }
+
+#app { position: relative; height: 100%; }
+.view { position: absolute; inset: 0; overflow-y: auto; -webkit-overflow-scrolling: touch; overscroll-behavior: contain;
+  background: radial-gradient(120% 60% at 50% -10%, var(--bg-glow), transparent 60%), var(--bg); }
+.wrap {
+  max-width: 560px; margin: 0 auto;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  padding-block: 14px calc(var(--dock-h) + 40px + env(safe-area-inset-bottom, 0px));
+  display: flex; flex-direction: column; gap: 18px;
+}
+
+/* topo */
+.top { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.brand { display: flex; align-items: center; gap: 10px; min-width: 0; }
+.mark { width: 38px; height: 38px; flex: none; border-radius: 10px; background: var(--sign); color: var(--sign-ink);
+  display: grid; place-items: center; font-family: var(--f-hud); font-weight: 700; font-size: 16px; }
+.brand h1 { margin: 0; font-family: var(--f-hud); font-weight: 700; font-size: 21px; line-height: 1.05; text-wrap: balance; }
+.brand small { display: block; color: var(--muted); font-size: 13px; font-weight: 500; }
+.clock { font-family: var(--f-hud); font-size: 20px; font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; display: flex; align-items: center; gap: 8px; }
+.live { width: 8px; height: 8px; border-radius: 50%; background: var(--live); animation: pulse 2s infinite; flex: none; }
+@keyframes pulse { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--live) 60%, transparent); } 70% { box-shadow: 0 0 0 8px transparent; } 100% { box-shadow: 0 0 0 0 transparent; } }
+
+.sec { display: flex; flex-direction: column; gap: 10px; }
+.sec-h { display: flex; align-items: baseline; justify-content: space-between; gap: 8px; }
+.sec-h h2 { margin: 0; font-family: var(--f-hud); font-size: 14px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.link { background: none; border: 0; color: var(--ink); text-decoration: underline 2px var(--sign); text-underline-offset: 4px; font-weight: 600; font-size: 14px; padding: 6px 0; }
+.panel { background: var(--panel); border: 1px solid var(--line); border-radius: 16px; box-shadow: var(--shadow); }
+.note { font-size: 13px; color: var(--muted); line-height: 1.45; margin: 0; }
+.tag { font-family: var(--f-hud); font-size: 11px; font-weight: 600; letter-spacing: .08em; text-transform: uppercase; padding: 2px 6px; border-radius: 4px; border: 1px solid var(--line-2); color: var(--muted); }
+.chip { font-family: var(--f-hud); font-weight: 700; font-size: 14px; color: #fff; border-radius: 6px; padding: 3px 7px; min-width: 34px; text-align: center; background: var(--c, var(--panel-2)); line-height: 1.2; display: inline-block; }
+
+/* aviso no topo */
+.alert { display: flex; align-items: center; gap: 10px; width: 100%; text-align: left; padding: 10px 12px; border-radius: 12px; border: 1px solid color-mix(in srgb, var(--sev) 45%, transparent); background: color-mix(in srgb, var(--sev) 12%, var(--panel)); }
+.alert .lv { font-family: var(--f-hud); font-weight: 700; font-size: 12px; letter-spacing: .1em; color: var(--sev); flex: none; }
+.alert .tx { flex: 1; min-width: 0; font-weight: 600; font-size: 15px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+/* cartão da parada — o painel principal do HUD */
+.stop { position: relative; overflow: hidden; }
+.stop::before, .stop::after { content: ""; position: absolute; width: 14px; height: 14px; border: 2px solid var(--sign); pointer-events: none; }
+.stop::before { top: 8px; left: 8px; border-right: 0; border-bottom: 0; border-radius: 4px 0 0 0; }
+.stop::after { bottom: 8px; right: 8px; border-left: 0; border-top: 0; border-radius: 0 0 4px 0; }
+.stop-h { display: flex; align-items: center; gap: 10px; padding: 16px 16px 0 24px; }
+.stop-h .t { flex: 1; min-width: 0; }
+.eyebrow { font-family: var(--f-hud); font-size: 12px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.stop-h .nm { font-family: var(--f-hud); font-size: 22px; font-weight: 700; line-height: 1.15; overflow-wrap: anywhere; }
+.btn-ghost { border: 1px solid var(--line-2); background: var(--panel-2); border-radius: 999px; padding: 7px 12px; font-weight: 600; font-size: 14px; flex: none; }
+.hero { display: grid; grid-template-columns: auto 1fr; gap: 16px; align-items: center; padding: 14px 16px 6px 24px; }
+.ring { position: relative; width: 92px; height: 92px; }
+.ring svg { width: 92px; height: 92px; transform: rotate(-90deg); }
+.ring .bgc { fill: none; stroke: var(--line); stroke-width: 6; }
+.ring .fgc { fill: none; stroke: var(--c, var(--sign)); stroke-width: 6; stroke-linecap: round; transition: stroke-dashoffset .8s ease; }
+.ring .v { position: absolute; inset: 0; display: grid; place-items: center; text-align: center; line-height: .9; }
+.ring .v b { font-family: var(--f-hud); font-size: 34px; font-weight: 700; display: block; }
+.ring .v span { font-family: var(--f-hud); font-size: 12px; font-weight: 600; color: var(--muted); letter-spacing: .1em; }
+.ring .v b.now { font-size: 14px; color: var(--ok); letter-spacing: .04em; }
+.hero .info { min-width: 0; display: flex; flex-direction: column; gap: 4px; }
+.hero .dest { font-size: 20px; font-weight: 700; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.hero .sub { color: var(--muted); font-size: 14px; }
+.rows { list-style: none; margin: 0; padding: 4px 16px 4px 24px; }
+.row { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 12px; padding: 10px 0; border-top: 1px solid var(--line); }
+.row .d { font-weight: 600; }
+.row .s { color: var(--muted); font-size: 13px; }
+.eta { font-family: var(--f-hud); font-variant-numeric: tabular-nums; text-align: right; line-height: 1; white-space: nowrap; }
+.eta b { font-size: 24px; font-weight: 700; }
+.eta span { font-size: 12px; color: var(--muted); margin-left: 2px; letter-spacing: .06em; }
+.eta.now b { color: var(--ok); font-size: 15px; letter-spacing: .04em; }
+.empty { padding: 14px 0; color: var(--muted); }
+.acts { display: flex; gap: 8px; padding: 6px 16px 16px 24px; }
+.btn { border: 1px solid var(--line-2); background: var(--panel-2); border-radius: 12px; padding: 11px 14px; font-weight: 600; display: inline-flex; align-items: center; gap: 8px; justify-content: center; }
+.btn.pri { background: var(--sign); border-color: var(--sign); color: var(--sign-ink); }
+.btn.grow { flex: 1; }
+.btn svg { width: 18px; height: 18px; flex: none; }
+
+/* faixas das linhas */
+.lc { padding: 12px 14px 10px; display: flex; flex-direction: column; gap: 6px; cursor: pointer; }
+.lc-top { display: flex; align-items: center; gap: 10px; }
+.lc-top .n { font-weight: 700; flex: 1; min-width: 0; }
+.lc-top .r { font-family: var(--f-hud); font-size: 13px; color: var(--muted); white-space: nowrap; display: flex; gap: 6px; align-items: center; }
+.strip { position: relative; height: 70px; margin: 0 10px; }
+.track { position: absolute; left: 0; right: 0; top: 33px; height: 4px; border-radius: 2px; background: var(--c); }
+.sd { position: absolute; top: 29px; width: 12px; height: 12px; margin-left: -6px; border-radius: 50%; background: var(--panel); border: 3px solid var(--c); padding: 0; }
+.sd.mine { width: 18px; height: 18px; margin-left: -9px; top: 26px; background: var(--sign); border-color: var(--sign-ink); box-shadow: 0 0 0 4px color-mix(in srgb, var(--sign) 30%, transparent); }
+.sd::after { content: ""; position: absolute; inset: -12px; }
+.bz { position: absolute; width: 24px; height: 18px; margin-left: -12px; border-radius: 5px; background: var(--c); color: #fff; display: grid; place-items: center; transition: left 1s linear; box-shadow: 0 0 10px color-mix(in srgb, var(--c) 55%, transparent); }
+.bz.ida { top: 4px; } .bz.volta { top: 48px; }
+.bz svg { width: 13px; height: 13px; }
+.bz.sim { opacity: .8; outline: 2px dashed color-mix(in srgb, var(--c) 60%, transparent); outline-offset: 1px; box-shadow: none; }
+.simt { font-family: var(--f-hud); font-size: 10px; font-weight: 700; letter-spacing: .08em; color: var(--warn); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; margin-right: 2px; }
+.simban { display: flex; gap: 10px; align-items: flex-start; padding: 10px 12px; border-radius: 14px; border: 1px dashed var(--warn); background: color-mix(in srgb, var(--warn) 12%, var(--panel)); font-size: 13px; line-height: 1.4; color: var(--ink); }
+.simban b { font-family: var(--f-hud); color: var(--warn); letter-spacing: .06em; flex: none; }
+.mhud .simban { align-self: flex-start; max-width: min(100% - 24px, 420px); margin: 0 12px; padding: 6px 10px; font-size: 12px; background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.btn.late { border-color: color-mix(in srgb, var(--warn) 60%, var(--line-2)); }
+.lt-ctl { display: grid; gap: 10px; margin: 10px 0; }
+.lt-ctl .seg { margin: 0; }
+.stp { display: flex; align-items: center; gap: 10px; justify-content: space-between; }
+.stp .v { font-family: var(--f-hud); font-weight: 700; font-size: 18px; min-width: 70px; text-align: center; }
+.stp button { width: 40px; height: 40px; border-radius: 12px; border: 1px solid var(--line-2); background: var(--panel-2); font-size: 20px; font-weight: 700; color: var(--ink); }
+.lt-big { padding: 14px 16px; border-radius: 16px; background: var(--panel-2); border: 1px solid var(--line-2); text-align: center; }
+.lt-big .n { font-family: var(--f-hud); font-size: 46px; font-weight: 700; line-height: 1.05; font-variant-numeric: tabular-nums; }
+.lt-big.ok .n { color: var(--ok); } .lt-big.warn .n { color: var(--warn); } .lt-big.bad .n { color: var(--bad); }
+.lt-rows { list-style: none; margin: 10px 0 0; padding: 0; }
+.lt-rows li { display: grid; grid-template-columns: auto 1fr auto; gap: 10px; align-items: center; padding: 10px 0; border-top: 1px solid var(--line); }
+.lt-rows .st { font-family: var(--f-hud); font-weight: 700; font-size: 14px; text-align: right; }
+.lt-rows .ok { color: var(--ok); } .lt-rows .warn { color: var(--warn); } .lt-rows .bad { color: var(--bad); }
+.lt-rows li.gone { opacity: .5; }
+.eroad { padding: 14px 16px; display: grid; gap: 12px; }
+.eroad .r { display: grid; gap: 6px; }
+.eroad .bar { position: relative; height: 8px; border-radius: 99px; background: var(--line); }
+.eroad .bar i { position: absolute; left: 0; top: 0; bottom: 0; border-radius: 99px; background: var(--emb); }
+.eroad .bar b { position: absolute; top: 50%; width: 14px; height: 14px; margin: -7px 0 0 -7px; border-radius: 50%; background: var(--emb); border: 2px dashed var(--bg); }
+.lbls { display: flex; justify-content: space-between; gap: 8px; font-size: 13px; color: var(--muted); }
+.lbls .m { color: var(--ink); font-weight: 600; text-align: center; }
+.legend { font-family: var(--f-hud); font-size: 12px; color: var(--muted); display: flex; gap: 12px; }
+
+/* eventos */
+.carousel { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(230px, 78%); gap: 10px; overflow-x: auto; scroll-snap-type: x mandatory; padding-bottom: 4px; scrollbar-width: none; }
+.carousel::-webkit-scrollbar { display: none; }
+.ev { display: grid; grid-template-columns: auto 1fr; gap: 12px; align-items: start; padding: 12px; text-align: left; width: 100%; scroll-snap-align: start; }
+.date { width: 52px; border-radius: 10px; background: color-mix(in srgb, var(--cc) 16%, var(--panel-2)); border: 1px solid color-mix(in srgb, var(--cc) 45%, transparent); text-align: center; padding: 6px 0 5px; line-height: 1; }
+.date b { display: block; font-family: var(--f-hud); font-size: 24px; font-weight: 700; color: var(--cc); }
+.date span { font-family: var(--f-hud); font-size: 11px; font-weight: 600; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
+.ev .t { font-weight: 700; line-height: 1.25; }
+.ev .p { color: var(--muted); font-size: 13px; margin-top: 2px; }
+.ev .w { font-family: var(--f-hud); font-size: 12px; font-weight: 600; color: var(--cc); letter-spacing: .06em; text-transform: uppercase; margin-top: 6px; display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.month { font-family: var(--f-hud); font-size: 13px; font-weight: 600; letter-spacing: .14em; text-transform: uppercase; color: var(--muted); margin: 6px 2px -2px; }
+.av { padding: 12px 14px; display: flex; flex-direction: column; gap: 6px; }
+.av .h { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.sev { font-family: var(--f-hud); font-size: 11px; font-weight: 700; letter-spacing: .1em; padding: 3px 7px; border-radius: 5px; color: var(--sev); background: color-mix(in srgb, var(--sev) 15%, transparent); }
+.av .t { font-weight: 700; }
+.av .x { color: var(--muted); font-size: 14px; line-height: 1.4; }
+
+.embt { display: flex; align-items: center; gap: 12px; padding: 12px 14px; width: 100%; text-align: left; }
+.embt .i { flex: 1; min-width: 0; }
+
+/* filtros e segmentos */
+.chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; }
+.chips::-webkit-scrollbar { display: none; }
+.fc { border: 1px solid var(--line-2); border-radius: 999px; padding: 7px 12px; background: var(--panel); font-weight: 600; font-size: 14px; white-space: nowrap; display: inline-flex; gap: 6px; align-items: center; }
+.fc i { width: 9px; height: 9px; border-radius: 50%; background: var(--c); }
+.fc[aria-pressed="true"] { background: var(--ink); color: var(--bg); border-color: var(--ink); }
+.seg { display: grid; grid-auto-flow: column; grid-auto-columns: 1fr; background: var(--panel); border: 1px solid var(--line); border-radius: 12px; padding: 4px; }
+.seg button { border: 0; background: none; border-radius: 9px; padding: 10px 8px; font-weight: 700; display: flex; justify-content: center; gap: 6px; align-items: center; }
+.seg button[aria-pressed="true"] { background: var(--sign); color: var(--sign-ink); }
+.badge { font-family: var(--f-hud); font-size: 12px; min-width: 20px; height: 20px; border-radius: 10px; padding: 0 6px; display: inline-grid; place-items: center; background: var(--bad); color: #fff; }
+
+/* lista de ônibus */
+.bl { list-style: none; margin: 0; padding: 0; overflow: hidden; }
+.br { width: 100%; background: none; border: 0; border-top: 1px solid var(--line); text-align: left; padding: 12px 14px; display: grid; grid-template-columns: auto 1fr auto; gap: 2px 12px; align-items: center; }
+.bl li:first-child .br { border-top: 0; }
+.br .bi { width: 36px; height: 36px; border-radius: 10px; background: var(--c); color: #fff; display: grid; place-items: center; grid-row: 1 / 3; align-self: start; box-shadow: 0 0 12px color-mix(in srgb, var(--c) 40%, transparent); }
+.br .bi svg { width: 20px; height: 20px; }
+.br .ln { font-weight: 700; }
+.br .dr { color: var(--ink); font-size: 14px; }
+.br .at { grid-column: 2 / 4; color: var(--muted); font-size: 13px; }
+.br .car { font-family: var(--f-hud); font-size: 11px; color: var(--muted); text-align: right; letter-spacing: .06em; line-height: 1.2; }
+.br .car b { font-size: 15px; color: var(--ink); letter-spacing: 0; }
+
+/* embaixador */
+.board { padding: 16px; display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; }
+.board .big { font-family: var(--f-hud); font-size: 52px; font-weight: 700; line-height: 1; font-variant-numeric: tabular-nums; }
+.board .in { font-family: var(--f-hud); font-size: 20px; color: var(--emb); font-weight: 700; }
+.times { display: grid; grid-template-columns: repeat(auto-fill, minmax(76px, 1fr)); gap: 8px; }
+.time { background: var(--panel); border: 1px solid var(--line); border-radius: 10px; padding: 10px 6px; text-align: center; font-family: var(--f-hud); font-size: 19px; font-weight: 600; font-variant-numeric: tabular-nums; }
+.time.past { opacity: .32; }
+.time.next { border-color: var(--emb); color: var(--emb); box-shadow: 0 0 0 1px var(--emb), 0 0 18px color-mix(in srgb, var(--emb) 30%, transparent); }
+
+/* doca */
+.dock {
+  position: fixed; z-index: 1700; left: 50%; transform: translateX(-50%);
+  bottom: calc(10px + env(safe-area-inset-bottom, 0px));
+  width: min(calc(100% - 20px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), 520px);
+  height: var(--dock-h); display: grid; grid-template-columns: repeat(5, 1fr);
+  background: var(--glass); border: 1px solid var(--line-2); border-radius: 22px; box-shadow: var(--shadow);
+  -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); padding: 6px;
+}
+.tab { background: none; border: 0; border-radius: 16px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 3px; color: var(--muted); font-size: 11px; font-weight: 600; min-width: 0; }
+.tab svg { width: 22px; height: 22px; }
+.tab[aria-selected="true"] { color: var(--sign-ink); background: var(--sign); }
+
+/* mapa */
+#v-mapa { overflow: hidden; background: var(--bg); }
+#map { position: absolute; inset: 0; background: var(--bg); }
+.mhud { position: absolute; z-index: 600; top: 10px; left: 0; right: 0; display: flex; flex-direction: column; gap: 8px; pointer-events: none;
+  padding-left: max(10px, env(safe-area-inset-left, 0px)); padding-right: max(10px, env(safe-area-inset-right, 0px)); }
+.mhud > * { pointer-events: auto; }
+.mbar { align-self: flex-start; display: flex; align-items: center; gap: 10px; padding: 8px 12px; border-radius: 14px; background: var(--glass); border: 1px solid var(--line-2); box-shadow: var(--shadow); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); font-family: var(--f-hud); font-weight: 600; font-size: 14px; }
+.mbar .sep { width: 1px; height: 16px; background: var(--line-2); }
+.mhud .chips { align-self: flex-start; max-width: 100%; }
+.mhud .chips .fc { background: var(--glass); -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.mhud .chips .fc[aria-pressed="false"] { opacity: .55; }
+.mhud .chips .fc[aria-pressed="true"] { color: var(--ink); border-color: var(--c); box-shadow: inset 0 0 0 1px var(--c); }
+.mside { position: absolute; z-index: 600; right: max(10px, env(safe-area-inset-right, 0px)); bottom: calc(var(--dock-h) + 24px + env(safe-area-inset-bottom, 0px)); display: flex; flex-direction: column; gap: 8px; }
+.mbtn { width: 46px; height: 46px; border-radius: 14px; border: 1px solid var(--line-2); background: var(--glass); box-shadow: var(--shadow); display: grid; place-items: center; -webkit-backdrop-filter: blur(12px); backdrop-filter: blur(12px); }
+.mbtn svg { width: 22px; height: 22px; }
+.mbtn.on { background: var(--sign); color: var(--sign-ink); border-color: var(--sign); }
+.leaflet-container { font-family: var(--f-body); background: var(--bg); }
+.leaflet-container img.leaflet-tile { mix-blend-mode: normal; }
+.leaflet-tile-pane { filter: saturate(.8) contrast(.96); }
+.tdark .leaflet-tile-pane { filter: invert(1) hue-rotate(185deg) brightness(.92) contrast(.88) saturate(.45); }
+.nw { text-decoration: none; color: inherit; display: flex; flex-direction: column; gap: 4px; padding: 12px 14px; text-align: left; width: 100%; }
+.nw .t { font-weight: 700; line-height: 1.3; }
+.nw .m { display: flex; gap: 8px; align-items: center; flex-wrap: wrap; font-size: 13px; color: var(--muted); }
+.src { display: inline-flex; align-items: center; gap: 6px; font-family: var(--f-hud); font-size: 11px; font-weight: 600; letter-spacing: .1em; text-transform: uppercase; color: var(--ok, #4fd98a); }
+.src::before { content: ""; width: 7px; height: 7px; border-radius: 50%; background: currentColor; }
+.cs { padding: 14px; display: flex; flex-direction: column; gap: 8px; }
+.cs .h { display: flex; align-items: center; gap: 12px; }
+.cs .lg { width: 46px; height: 46px; border-radius: 12px; display: grid; place-items: center; background: var(--cc); color: #111; font-family: var(--f-hud); font-weight: 700; font-size: 18px; flex: none; }
+.cs .t { font-weight: 700; font-size: 17px; font-family: var(--f-hud); letter-spacing: .02em; }
+.cs .p { color: var(--muted); font-size: 13px; }
+.cs .x { font-size: 14px; line-height: 1.4; }
+.cs .sa { display: flex; gap: 8px; flex-wrap: wrap; }
+.cs .sa a, .cs .sa button { text-decoration: none; color: inherit; flex: 1 1 auto; padding: 9px 12px; }
+a.btn { text-decoration: none; color: inherit; }
+.wait { padding: 16px; display: flex; flex-direction: column; gap: 6px; border-style: dashed; }
+.wait .t { font-family: var(--f-hud); font-weight: 700; font-size: 17px; }
+.wait .x { color: var(--muted); font-size: 14px; line-height: 1.45; }
+.evimg { width: 100%; max-height: 220px; object-fit: cover; border-radius: 14px; margin: 0 0 10px; display: block; background: var(--panel-2); }
+.evtx { white-space: pre-line; max-height: 160px; overflow: auto; color: var(--ink); }
+.ev .date.img { background-size: cover; background-position: center; color: #fff; text-shadow: 0 1px 3px rgb(0 0 0 / .8); }
+.ev .m { margin-top: 6px; display: flex; gap: 8px; align-items: center; font-size: 12px; color: var(--muted); }
+.nw img { width: 100%; max-height: 160px; object-fit: cover; border-radius: 10px; margin-bottom: 6px; }
+.nw .x { color: var(--muted); font-size: 14px; line-height: 1.4; }
+.kd { font-family: var(--f-hud); font-size: 11px; font-weight: 700; letter-spacing: .08em; padding: 2px 6px; border-radius: 4px; }
+.k-av { background: color-mix(in srgb, var(--warn) 22%, transparent); color: var(--warn); }
+.k-ev { background: color-mix(in srgb, var(--c-festa) 22%, transparent); color: var(--c-festa); }
+.src.s-instagram { color: #e1306c; } .src.s-sympla { color: #ff6b35; } .src.s-cheers { color: #8a5cff; } .src.s-prefeitura { color: var(--c-pref); }
+.src + span { margin-left: 6px; }
+.gps { font-family: var(--f-hud); font-size: 10px; font-weight: 700; letter-spacing: .08em; color: var(--ok); border: 1px solid currentColor; border-radius: 4px; padding: 0 4px; margin-right: 2px; }
+.eta.live-eta b { color: var(--ok); }
+.ring.lv .fgc { filter: drop-shadow(0 0 6px var(--c)); }
+.bm.old b { opacity: .55; }
+.fontes { display: flex; justify-content: space-between; gap: 10px; padding: 12px 14px; font-weight: 600; width: 100%; text-align: left; }
+.fontes span:last-child { color: var(--muted); font-weight: 500; font-size: 13px; }
+button.clock { background: none; border: 0; color: inherit; font: inherit; cursor: pointer; }
+.srcl { list-style: none; padding: 0; margin: 12px 0; display: grid; gap: 10px; }
+.srcl li { display: grid; grid-template-columns: 12px 1fr; gap: 10px; align-items: start; }
+.dot { width: 10px; height: 10px; border-radius: 50%; margin-top: 6px; background: var(--muted); }
+.dot.d-ok { background: var(--ok); } .dot.d-erro { background: var(--bad); } .dot.d-desligada { background: var(--warn); }
+.pk-q { width: 100%; margin-top: 10px; font: inherit; color: var(--ink); background: var(--panel-2); border: 1px solid var(--line-2); border-radius: 12px; padding: 10px 12px; }
+.cs .h { background: none; border: 0; color: inherit; font: inherit; text-align: left; padding: 0; width: 100%; }
+.cs .link { text-align: left; }
+.evp.vn b { width: 30px; height: 30px; font-size: 12px; border-radius: 50%; }
+.apps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 8px; }
+.ap { text-decoration: none; color: inherit; padding: 12px; display: flex; flex-direction: column; gap: 4px; }
+.ap b { font-family: var(--f-hud); font-size: 15px; }
+.ap span { font-size: 12px; color: var(--muted); line-height: 1.3; }
+.leaflet-bottom.leaflet-left { bottom: calc(var(--dock-h) + 16px + env(safe-area-inset-bottom, 0px)); }
+.leaflet-control-attribution { background: var(--glass) !important; color: var(--muted) !important; font-size: 10px; border-radius: 6px; }
+.leaflet-control-attribution a { color: var(--muted) !important; }
+.leaflet-tooltip.sl { background: var(--glass); color: var(--ink); border: 1px solid var(--line-2); border-radius: 6px; font-family: var(--f-hud); font-weight: 600; font-size: 12px; padding: 2px 6px; box-shadow: none; }
+.leaflet-tooltip.sl::before { display: none; }
+.z-lo .leaflet-tooltip.sl.minor { display: none; }
+.leaflet-marker-icon.bus-icon { transition: transform 1s linear; }
+.no-tr .leaflet-marker-icon.bus-icon, .leaflet-zoom-anim .leaflet-marker-icon.bus-icon { transition: none; }
+.bm { position: relative; width: 34px; height: 34px; }
+.bm .hd { position: absolute; inset: -8px; }
+.bm .hd::before { content: ""; position: absolute; left: 50%; top: 0; margin-left: -6px; border: 6px solid transparent; border-top: 0; border-bottom: 9px solid var(--c); }
+.bm b { position: absolute; inset: 0; border-radius: 50%; background: var(--c); color: #fff; display: grid; place-items: center; font-family: var(--f-hud); font-size: 12px; font-weight: 700; border: 2px solid var(--bg); box-shadow: 0 4px 10px rgb(0 0 0 / .35); }
+.bm.sel b { animation: busp 1.6s infinite; }
+.bm.sim b { border: 2px dashed var(--bg); opacity: .9; }
+.bm.sim::after { content: "SIM"; position: absolute; left: 50%; top: 31px; transform: translateX(-50%); font: 700 8px/1 var(--f-hud); letter-spacing: .08em; padding: 2px 3px; border-radius: 3px; background: var(--warn); color: #111; }
+.bm.emb b { border-radius: 9px; font-size: 10px; }
+@keyframes busp { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--c) 70%, transparent), 0 4px 10px rgb(0 0 0 / .35); } 100% { box-shadow: 0 0 0 16px transparent, 0 4px 10px rgb(0 0 0 / .35); } }
+.leaflet-div-icon.bus-icon, .leaflet-div-icon.ev-icon, .leaflet-div-icon.you-icon { background: none; border: 0; }
+.evp { width: 34px; height: 40px; display: grid; justify-items: center; }
+.evp b { width: 34px; height: 34px; border-radius: 10px; background: var(--cc); color: #111; display: grid; place-items: center; align-content: center; font-family: var(--f-hud); font-size: 14px; font-weight: 700; line-height: .95; text-align: center; border: 2px solid var(--bg); }
+.evp b small { display: block; font-size: 8px; letter-spacing: .08em; }
+.evp i { width: 2px; height: 6px; background: var(--cc); }
+.z-lo .evp { align-content: end; padding-bottom: 2px; }
+.z-lo .evp b { width: 14px; height: 14px; border-radius: 4px; font-size: 0; transform: rotate(45deg); }
+.z-lo .evp b small, .z-lo .evp i { display: none; }
+.z-lo .bm { transform: scale(.82); }
+.youm { width: 22px; height: 22px; border-radius: 50%; background: var(--you); border: 3px solid #fff; animation: youp 2s infinite; }
+@keyframes youp { 0% { box-shadow: 0 0 0 0 color-mix(in srgb, var(--you) 60%, transparent); } 100% { box-shadow: 0 0 0 18px transparent; } }
+
+/* gavetas */
+.scrim { position: fixed; inset: 0; background: rgb(3 6 12 / .5); z-index: 1500; }
+.sheet {
+  position: fixed; z-index: 1600; left: 50%; transform: translateX(-50%);
+  bottom: calc(var(--dock-h) + 20px + env(safe-area-inset-bottom, 0px));
+  width: min(calc(100% - 20px - env(safe-area-inset-left, 0px) - env(safe-area-inset-right, 0px)), 540px);
+  max-height: calc(100% - var(--dock-h) - 60px - env(safe-area-inset-bottom, 0px) - env(safe-area-inset-top, 0px));
+  overflow-y: auto; background: var(--panel); border: 1px solid var(--line-2); border-radius: 20px; box-shadow: 0 20px 50px rgb(0 0 0 / .45);
+  padding: 16px; animation: up .22s ease-out;
+}
+@keyframes up { from { transform: translate(-50%, 16px); opacity: 0; } to { transform: translate(-50%, 0); opacity: 1; } }
+.sheet h3 { margin: 2px 48px 2px 0; font-family: var(--f-hud); font-size: 22px; font-weight: 700; line-height: 1.2; }
+.sheet .rows { padding: 4px 0; }
+.sheet .sx { position: absolute; top: 10px; right: 10px; width: 36px; height: 36px; border-radius: 10px; border: 1px solid var(--line-2); background: var(--panel-2); display: grid; place-items: center; }
+.sheet .sx svg { width: 18px; height: 18px; }
+.sa { display: flex; gap: 8px; margin-top: 12px; flex-wrap: wrap; }
+.kv { display: grid; grid-template-columns: auto 1fr; gap: 8px 12px; font-size: 14px; margin: 12px 0 0; }
+.kv dt { color: var(--muted); }
+.kv dd { margin: 0; font-weight: 600; line-height: 1.5; }
+.sl-list { list-style: none; padding: 0; margin: 10px 0 0; }
+.sl-list button { width: 100%; text-align: left; background: none; border: 0; border-top: 1px solid var(--line); padding: 12px 2px; display: flex; justify-content: space-between; gap: 12px; }
+.sl-list .dd { color: var(--muted); font-family: var(--f-hud); font-variant-numeric: tabular-nums; white-space: nowrap; }
+.sl-list .sel { font-weight: 700; text-decoration: underline 2px var(--sign); text-underline-offset: 4px; }
+.nexts { list-style: none; margin: 10px 0 0; padding: 0; }
+.nexts li { display: grid; grid-template-columns: 18px 1fr auto; gap: 10px; align-items: center; padding: 7px 0; }
+.nexts li i { width: 12px; height: 12px; border-radius: 50%; border: 3px solid var(--c); background: var(--panel); justify-self: center; }
+.nexts li:first-child i { background: var(--c); }
+.nexts .m { font-family: var(--f-hud); font-weight: 600; color: var(--muted); font-variant-numeric: tabular-nums; }
+
+.toast { position: fixed; z-index: 2000; left: 50%; transform: translateX(-50%); top: calc(12px + env(safe-area-inset-top, 0px));
+  background: var(--ink); color: var(--bg); padding: 10px 14px; border-radius: 12px; width: max-content; max-width: min(92vw, 460px); font-size: 14px; font-weight: 500; box-shadow: var(--shadow); }
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { animation: none !important; transition: none !important; }
+}
+</style>
+
+<div id="app">
+  <section class="view" id="v-inicio" role="tabpanel" aria-labelledby="t-inicio"></section>
+  <section class="view" id="v-onibus" role="tabpanel" aria-labelledby="t-onibus" hidden></section>
+  <section class="view" id="v-mapa" role="tabpanel" aria-labelledby="t-mapa" hidden>
+    <div id="map" aria-label="Mapa das linhas, paradas e ônibus"></div>
+    <div class="mhud">
+      <div class="mbar"><span class="live"></span><span id="mCount">0 ônibus ao vivo</span><span class="sep"></span><span class="ck">--:--</span></div>
+      <div class="chips" id="mChips" role="group" aria-label="Mostrar no mapa"></div>
+      <div class="simban" id="mSim" hidden></div>
+    </div>
+    <div class="mside">
+      <button class="mbtn" type="button" id="mFit" aria-label="Ver a cidade toda"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><path d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5"/></svg></button>
+      <button class="mbtn on" type="button" id="mNear" aria-label="Parada mais perto de mim"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M2 12h3M19 12h3"/></svg></button>
+    </div>
+  </section>
+  <section class="view" id="v-cidade" role="tabpanel" aria-labelledby="t-cidade" hidden></section>
+  <section class="view" id="v-embaixador" role="tabpanel" aria-labelledby="t-embaixador" hidden></section>
+
+  <nav class="dock" role="tablist" aria-label="Seções">
+    <button class="tab" id="t-inicio" role="tab" data-v="inicio" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10"/></svg>Início</button>
+    <button class="tab" id="t-onibus" role="tab" data-v="onibus" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="5" y="3" width="14" height="15" rx="3"/><path d="M5 11h14M8 21v-3M16 21v-3"/></svg>Ônibus</button>
+    <button class="tab" id="t-mapa" role="tab" data-v="mapa" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>Mapa</button>
+    <button class="tab" id="t-cidade" role="tab" data-v="cidade" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/><path d="m12 13 1 2 2 .3-1.5 1.4.4 2.1-1.9-1-1.9 1 .4-2.1L9 15.3l2-.3 1-2Z"/></svg>Cidade</button>
+    <button class="tab" id="t-embaixador" role="tab" data-v="embaixador" type="button"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 16V8a3 3 0 0 1 3-3h10l5 5v6"/><path d="M3 16h18M3 10h18"/><circle cx="7" cy="18" r="2"/><circle cx="17" cy="18" r="2"/></svg>Embaixador</button>
+  </nav>
+</div>
+<div id="layer"></div>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/leaflet/1.9.4/leaflet.min.js"></script>
+<script>
+"use strict";
+/* ================================================================
+   RIO GRANDE COM VOCÊ
+   Todos os dados vêm do servidor (server/), que lê fontes reais:
+   GTFS e GTFS-Realtime da operadora, site da prefeitura, Instagram,
+   Sympla e cadastros feitos no painel com o link da fonte.
+   Sem fonte oficial, a tela avisa. Enquanto o GPS não é liberado, os ônibus
+   aparecem como SIMULADOS (posição estimada pela tabela), sempre com aviso.
+   ================================================================ */
+const API = (() => { const a = "__API__"; return a.startsWith("__") ? "" : a.replace(/\/$/, ""); })();
+
+/* ---------------- util ---------------- */
+const $ = s => document.querySelector(s);
+const $$ = s => document.querySelectorAll(s);
+const esc = s => String(s ?? "").replace(/[&<>"']/g, c => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+const store = {
+  get(k, d) { try { const v = localStorage.getItem("rgcv:" + k); return v == null ? d : JSON.parse(v); } catch { return d; } },
+  set(k, v) { try { localStorage.setItem("rgcv:" + k, JSON.stringify(v)); return true; } catch { return false; } },
+};
+function setHTML(el, html) { if (el && el._h !== html) { el._h = html; el.innerHTML = html; return true; } return false; }
+const pad = n => String(n).padStart(2, "0");
+function fmt(min) { min = ((Math.round(min) % 1440) + 1440) % 1440; return pad(Math.floor(min / 60)) + ":" + pad(min % 60); }
+const hm = s => { const [h, m] = s.split(":").map(Number); return h * 60 + m; };
+const nowMin = d => d.getHours() * 60 + d.getMinutes() + d.getSeconds() / 60;
+const dkey = d => `${d.getFullYear()}-${pad(d.getMonth() + 1)}-${pad(d.getDate())}`;
+const addDays = (d, n) => new Date(d.getFullYear(), d.getMonth(), d.getDate() + n, 12);
+const dayKey = d => { const w = d.getDay(); return w === 0 ? "d" : w === 6 ? "s" : "u"; };
+const MESES = ["jan", "fev", "mar", "abr", "mai", "jun", "jul", "ago", "set", "out", "nov", "dez"];
+const SEMANA = ["dom", "seg", "ter", "qua", "qui", "sex", "sáb"];
+const DAYNAMES = { u: "Dia útil", s: "Sábado", d: "Domingo" };
+const PALETTE = ["--l1", "--l2", "--l3", "--l4", "--l5"];
+const cv = c => !c ? "var(--muted)" : c.startsWith("--") ? `var(${c})` : c;
+const tok = n => getComputedStyle(document.documentElement).getPropertyValue(n).trim();
+const col = c => !c ? tok("--muted") : c.startsWith("--") ? tok(c) : c;
+const ago = iso => { if (!iso) return "nunca"; const m = Math.round((Date.now() - new Date(iso)) / 60000); return m < 1 ? "agora" : m < 60 ? `há ${m} min` : m < 1440 ? `há ${Math.round(m / 60)} h` : `há ${Math.round(m / 1440)} d`; };
+const hhmm = d => pad(d.getHours()) + ":" + pad(d.getMinutes());
+const dayDiff = (a, b) => Math.round((new Date(b.getFullYear(), b.getMonth(), b.getDate()) - new Date(a.getFullYear(), a.getMonth(), a.getDate())) / 864e5);
+const dayLabel = (d, now) => { const k = dayDiff(now, d); return k === 0 ? "Hoje" : k === 1 ? "Amanhã" : `${SEMANA[d.getDay()]}, ${d.getDate()} ${MESES[d.getMonth()]}`; };
+const I = {
+  bus: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 4a3 3 0 0 1 3-3h8a3 3 0 0 1 3 3v12a2 2 0 0 1-1 1.7V20a1 1 0 0 1-2 0v-2H8v2a1 1 0 0 1-2 0v-2.3A2 2 0 0 1 5 16V4Zm2 2v5h10V6H7Zm1 9.5a1.2 1.2 0 1 0 0-.01Zm8 0a1.2 1.2 0 1 0 0-.01Z"/></svg>',
+  pin: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a7 7 0 0 0-7 7c0 5 7 13 7 13s7-8 7-13a7 7 0 0 0-7-7Zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5Z"/></svg>',
+  map: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M9 4 3 6v14l6-2 6 2 6-2V4l-6 2-6-2Z"/><path d="M9 4v14M15 6v14"/></svg>',
+  x: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg>',
+  star: '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="m12 3 2.6 5.6 6.1.7-4.5 4.2 1.2 6L12 16.6 6.6 19.5l1.2-6-4.5-4.2 6.1-.7L12 3Z"/></svg>',
+  ext: "↗",
+  clock: '<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><circle cx="12" cy="13" r="8"/><path d="M12 9v4l2.5 2.5M9 2h6"/></svg>',
+};
+let toastT;
+function toast(msg) {
+  let el = $(".toast");
+  if (!el) { el = document.createElement("div"); el.className = "toast"; el.setAttribute("role", "status"); document.body.appendChild(el); }
+  el.textContent = msg; el.hidden = false; clearTimeout(toastT); toastT = setTimeout(() => el.hidden = true, 4000);
+}
+const extA = (url, label, cls = "btn") => url ? `<a class="${cls}" href="${esc(url)}" target="_blank" rel="noopener">${label} ${I.ext}</a>` : "";
+const SRC_NAMES = { instagram: "Instagram", sympla: "Sympla", cheers: "Cheers", prefeitura: "Prefeitura", gtfs: "Operadora", "gtfs-rt": "Rastreio oficial", link: "Link" };
+function srcTag(s, when) {
+  if (!s) return "";
+  return `<span class="src s-${esc(s.kind)}">${esc(s.kind === "instagram" ? s.name : SRC_NAMES[s.kind] || s.name)}</span>${when ? `<span>${esc(when)}</span>` : ""}`;
+}
+function head(mark, title, sub, markStyle = "") {
+  return `<header class="top"><div class="brand"><div class="mark" style="${markStyle}">${mark}</div>
+    <div><h1>${title}</h1><small>${sub}</small></div></div><button class="clock" type="button" data-fontes aria-label="Fontes e atualização"><span class="live"></span><span class="ck">--:--</span></button></header>`;
+}
+const waitBox = (title, text, extra = "") => `<div class="panel wait"><div class="t">${title}</div><div class="x">${text}</div>${extra}</div>`;
+
+/* ---------------- geometria ---------------- */
+const RAD = Math.PI / 180;
+function dist(a, b) {
+  const dLat = (b[0] - a[0]) * RAD, dLng = (b[1] - a[1]) * RAD;
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(a[0] * RAD) * Math.cos(b[0] * RAD) * Math.sin(dLng / 2) ** 2;
+  return 12742 * Math.asin(Math.sqrt(h));
+}
+function bearing(a, b) {
+  const y = Math.sin((b[1] - a[1]) * RAD) * Math.cos(b[0] * RAD);
+  const x = Math.cos(a[0] * RAD) * Math.sin(b[0] * RAD) - Math.sin(a[0] * RAD) * Math.cos(b[0] * RAD) * Math.cos((b[1] - a[1]) * RAD);
+  return (Math.atan2(y, x) / RAD + 360) % 360;
+}
+// projeta um ponto na polilinha: devolve distância acumulada (km) do ponto mais próximo, a partir do segmento "from"
+function project(pat, p, from = 1, to = pat.pts.length - 1) {
+  let best = { d: Infinity, at: 0, i: 1 };
+  const kx = Math.cos(p[0] * RAD);
+  for (let i = Math.max(1, from); i <= to; i++) {
+    const a = pat.pts[i - 1], b = pat.pts[i];
+    const bx = (b[1] - a[1]) * kx, by = b[0] - a[0], px = (p[1] - a[1]) * kx, py = p[0] - a[0];
+    const L2 = bx * bx + by * by, t = L2 ? Math.max(0, Math.min(1, (px * bx + py * by) / L2)) : 0;
+    const q = [a[0] + by * t, a[1] + (b[1] - a[1]) * t], d = dist(p, q);
+    if (d < best.d) best = { d, at: pat.cum[i - 1] + (pat.cum[i] - pat.cum[i - 1]) * t, i };
+  }
+  return best;
+}
+function segAt(pat, at) { for (let i = 1; i < pat.pts.length; i++) if (pat.cum[i] >= at) return i; return pat.pts.length - 1; }
+function posAt(pat, at) {
+  const i = segAt(pat, at), a = pat.pts[i - 1], b = pat.pts[i];
+  const k = (at - pat.cum[i - 1]) / ((pat.cum[i] - pat.cum[i - 1]) || 1);
+  return [a[0] + (b[0] - a[0]) * k, a[1] + (b[1] - a[1]) * k];
+}
+const km = v => v < 1 ? Math.max(10, Math.round(v * 100) * 10) + " m" : v.toFixed(1).replace(".", ",") + " km";
+const walkMin = d => Math.max(1, Math.round(d / 0.075));
+
+/* ---------------- dados ---------------- */
+const D = {
+  bundle: null, live: store.get("c:live", null), news: store.get("c:news", null), events: store.get("c:events", null),
+  intercity: store.get("c:intercity", null), status: null, online: null, liveAt: 0, errors: {},
+  sim: null, embLocal: null, simLines: false,
+};
+// Vão junto com o app: a rede SIMULADA (usada só enquanto não há linhas oficiais) e os horários oficiais do Embaixador.
+// Festas cadastradas em data/festas.json. O app busca a versão mais nova no GitHub,
+// assim dá para pôr uma festa editando o arquivo, sem servidor e sem gerar outro APK.
+const FESTAS_URL = (() => { const a = "__FESTAS__"; return a.startsWith("__") ? "https://raw.githubusercontent.com/kingvampr/rio-grande-com-voce/main/data/festas.json" : a; })();
+async function loadLocal() {
+  const get = async f => { try { const r = await fetch(f); return r.ok ? r.json() : null; } catch { return null; } };
+  [D.sim, D.embLocal, D.venuesLocal, D.festasLocal] = await Promise.all([get("data/sim-network.json"), get("data/embaixador.json"), get("data/venues.json"), get("data/festas.json")]);
+  if (!D.events) localEvents();
+}
+// Agenda montada no próprio aparelho: casas + festas do arquivo + eventos divulgados pela prefeitura.
+function localEvents() {
+  const venues = D.venuesLocal || [], f = D.festasLocal || {}, news = (D.news && D.news.items) || [];
+  const items = (f.items || []).filter(e => e && e.id && e.title && e.start && e.sourceUrl).map(e => {
+    const v = venues.find(x => x.id === e.venue);
+    let host = ""; try { host = new URL(e.sourceUrl).hostname.replace(/^www\./, ""); } catch {}
+    const kind = /instagram/.test(host) ? "instagram" : /sympla/.test(host) ? "sympla" : /cheers/.test(host) ? "cheers" : /gov\.br$/.test(host) ? "prefeitura" : "link";
+    return { id: "f-" + e.id, title: e.title, start: e.start, end: e.end || null, hasTime: /T\d/.test(e.start), venue: e.venue || null,
+      place: e.place || (v && v.name) || null, addr: e.addr || (v && v.addr) || null, pos: e.pos || (v && v.pos) || null, image: e.image || null, text: e.text || null,
+      postedAt: null, source: { kind, name: e.sourceName || host || "link", url: e.sourceUrl } };
+  }).sort((a, b) => String(a.start).localeCompare(String(b.start)));
+  const fromNews = news.filter(n => n.kind === "evento").map(n => ({ id: "pref-" + n.id, title: n.title, start: null, end: null, hasTime: false, venue: null, place: null, pos: null,
+    image: n.image, text: n.summary, postedAt: n.date, source: n.source, newsOnly: true }));
+  D.events = { at: f.updatedAt ? new Date(f.updatedAt + "T12:00:00-03:00").toISOString() : null, items, news: fromNews, venues, local: true };
+}
+async function loadFestasRemote() {
+  try { const r = await fetch(FESTAS_URL + "?t=" + Math.floor(Date.now() / 300e3), { cache: "no-store" }); if (r.ok) { const j = await r.json(); if (j && Array.isArray(j.items)) { D.festasLocal = j; store.set("c:festas", j); } } }
+  catch { const c = store.get("c:festas", null); if (c) D.festasLocal = c; }
+}
+const intercity = () => (D.intercity && D.intercity.dirs) ? D.intercity : (D.embLocal && D.embLocal.dirs) ? D.embLocal : null;
+let STOPS = {}, LINES = [], TRIPIDX = new Map(), STOPLINES = new Map();
+function buildModel(b) {
+  STOPS = b ? b.stops : {}; TRIPIDX = new Map(); STOPLINES = new Map();
+  D.simLines = !!(b && b.simulated);
+  LINES = !b ? [] : b.lines.map((l, i) => {
+    const ln = { id: l.id, code: l.code, name: l.name || l.code, color: l.color || PALETTE[i % PALETTE.length], trips: l.trips || {}, pats: [] };
+    ln.pats = l.pats.map(p => {
+      const pts = p.shape && p.shape.length > 1 ? p.shape : p.stops.map(id => STOPS[id].pos);
+      const pat = { dir: p.dir, headsign: p.headsign, pts, cum: [0], stops: [], line: ln };
+      for (let k = 1; k < pts.length; k++) pat.cum.push(pat.cum[k - 1] + dist(pts[k - 1], pts[k]));
+      pat.len = pat.cum[pat.cum.length - 1] || 1;
+      let from = 1;
+      for (const id of p.stops) {
+        const pr = project(pat, STOPS[id].pos, from, Math.min(pts.length - 1, from + 400));
+        from = pr.i; pat.stops.push({ id, at: pr.at, f: pr.at / pat.len });
+      }
+      pat.dest = p.headsign || (STOPS[p.stops[p.stops.length - 1]] || {}).name || "";
+      pat.first = p.stops[0]; pat.last = p.stops[p.stops.length - 1];
+      return pat;
+    });
+    if (l.headways) ln.trips = simTrips(l, ln.pats);
+    // padrão principal (o de mais viagens) para a faixa da tela inicial
+    const cnt = ln.pats.map(() => 0); for (const k in ln.trips) for (const t of ln.trips[k]) cnt[t[0]]++;
+    ln.main = ln.pats[cnt.indexOf(Math.max(...cnt))] || ln.pats[0];
+    ln.pts = ln.pats.flatMap(p => p.pts);
+    for (const p of ln.pats) for (const s of p.stops) { if (!STOPLINES.has(s.id)) STOPLINES.set(s.id, new Set()); STOPLINES.get(s.id).add(ln); }
+    for (const k in ln.trips) for (const t of ln.trips[k]) if (t[3]) TRIPIDX.set(t[3], { ln, pat: ln.pats[t[0]], dep: t[1], offs: t[2], date: k });
+    return ln;
+  });
+}
+// Horários SIMULADOS: saídas pelo intervalo estimado de cada linha; o tempo entre paradas é proporcional à distância.
+function simTrips(l, pats) {
+  const out = {}, now = new Date();
+  for (let k = -1; k <= 7; k++) {
+    const d = addDays(now, k), hw = l.headways[dayKey(d)], list = [];
+    if (hw) pats.forEach((p, pi) => {
+      const [a, b, step] = hw, offs = p.stops.map(x => Math.round(x.f * l.duration * 10) / 10);
+      for (let t = hm(a) + pi * Math.round(step / 2); t <= hm(b); t += step) list.push([pi, t, offs, null]);
+    });
+    out[dkey(d)] = list.sort((x, y) => x[1] - y[1]);
+  }
+  return out;
+}
+const simBundle = net => net ? { simulated: true, generatedAt: "sim", note: net.note, stops: net.stops, lines: net.lines } : null;
+function useSim() { if (!D.bundle && !D.simLines && D.sim) { buildModel(simBundle(D.sim)); remountAll(); } }
+const stopName = id => (STOPS[id] || {}).name || "Parada";
+const shortName = id => stopName(id).split(" · ")[0];
+const linesAt = id => [...(STOPLINES.get(id) || [])];
+const nearestStop = pos => { let b = null, bd = Infinity; for (const id in STOPS) { const d = dist(pos, STOPS[id].pos); if (d < bd) { bd = d; b = id; } } return b; };
+
+async function getJSON(path) {
+  const r = await fetch(API + path, { cache: "no-cache" });
+  if (!r.ok) { const e = new Error("HTTP " + r.status); e.status = r.status; throw e; }
+  return r.json();
+}
+async function pull(name, path, keep = true) {
+  try {
+    const j = await getJSON(path);
+    D[name] = j; D.online = true; delete D.errors[name];
+    if (keep) store.set("c:" + name, j);
+    return true;
+  } catch (e) {
+    D.errors[name] = e.status === 404 ? "sem dados" : "sem conexão";
+    if (!e.status) D.online = false;
+    return false;
+  }
+}
+async function loadBundle() {
+  const cached = await cacheGet("bundle");
+  if (cached && !D.bundle) { D.bundle = cached; buildModel(cached); remountAll(); }
+  useSim();
+  try {
+    const b = await getJSON("/v1/bundle"); D.online = true;
+    if (!D.bundle || D.bundle.generatedAt !== b.generatedAt) { D.bundle = b; buildModel(b); cachePut("bundle", b); remountAll(); }
+    delete D.errors.bundle;
+  } catch (e) {
+    D.errors.bundle = e.status === 404 ? "sem dados" : "sem conexão";
+    if (e.status === 404 && D.bundle) { D.bundle = null; cacheDel("bundle"); D.simLines = false; LINES = []; }
+    useSim();
+    if (!e.status) D.online = false;
+  }
+}
+// O pacote de linhas pode passar de 1 MB: fica no Cache Storage quando existir, senão no localStorage.
+async function cacheGet(k) { try { if (window.caches) { const r = await (await caches.open("rgcv-data")).match("/_" + k); if (r) return r.json(); } } catch {} return store.get("c:" + k, null); }
+async function cachePut(k, v) { try { if (window.caches) { await (await caches.open("rgcv-data")).put("/_" + k, new Response(JSON.stringify(v))); return; } } catch {} store.set("c:" + k, v); }
+async function cacheDel(k) { try { if (window.caches) await (await caches.open("rgcv-data")).delete("/_" + k); } catch {} try { localStorage.removeItem("rgcv:c:" + k); } catch {} }
+async function loadLive() { if (await pull("live", "/v1/live", false)) { D.liveAt = Date.now(); Live.ingest(); } }
+async function loadCity() {
+  await Promise.all([pull("news", "/v1/news"), pull("events", "/v1/events"), pull("intercity", "/v1/intercity"), pull("status", "/v1/status", false)]);
+  if (D.errors.news) await Fallback.news();
+  if (D.errors.events || !D.events || D.events.local) { await loadFestasRemote(); localEvents(); }
+  refreshAll();
+}
+
+/* Sem servidor, o próprio aparelho lê o site da prefeitura (no APK não há bloqueio de CORS).
+   Mesma leitura do server/lib/prefeitura.js: lista as notícias, abre as mais novas para pegar data, resumo e imagem. */
+const Fallback = {
+  ent: t => String(t || "").replace(/&nbsp;/g, " ").replace(/&amp;/g, "&").replace(/&quot;/g, '"').replace(/&#0?39;|&apos;/g, "'").replace(/&lt;/g, "<").replace(/&gt;/g, ">")
+    .replace(/&#(\d+);/g, (_, n) => String.fromCharCode(+n)).replace(/&#x([0-9a-f]+);/gi, (_, n) => String.fromCharCode(parseInt(n, 16))),
+  clean(t) { return this.ent(String(t || "").replace(/<[^>]+>/g, " ")).replace(/\s+/g, " ").trim(); },
+  sentence: t => (t && t === t.toUpperCase() && /[A-Z]/.test(t)) ? t.charAt(0) + t.slice(1).toLowerCase() : t,
+  RX_EV: /festa|festival|show|evento|carnaval|natal|r[eé]veillon|virada|feira|programa[cç][aã]o|apresenta|concerto|desfile|corrida|campeonato|torneio|copa|mostra|exposi[cç]|semana d|encontro|celebra|anivers[aá]rio|iemanj|navegantes|cultura|teatro|cinema|oficina|vacina[cç]|mutir[aã]o|sarau|baile|bloco|ver[aã]o/i,
+  RX_AV: /interdi|desvio|tr[aâ]nsito|bloqueio|[oô]nibus|transporte coletivo|itiner[aá]rio|obra|alerta|defesa civil|falta d.[aá]gua|abastecimento|energia el|temporal|ciclone|suspens|hor[aá]rio especial|tarifa|passagem/i,
+  log: [],
+  async text(u, ms = 12000) {
+    const c = new AbortController(), t = setTimeout(() => c.abort(), ms);
+    try {
+      const r = await fetch(u, { cache: "no-store", signal: c.signal });
+      if (!r.ok) throw new Error("HTTP " + r.status);
+      return await r.text();
+    } catch (e) {
+      const m = e && e.name === "AbortError" ? "demorou demais" : String((e && e.message) || e).slice(0, 80);
+      this.log.push(u.replace(/^https?:\/\//, "") + ": " + m); throw e;
+    } finally { clearTimeout(t); }
+  },
+  host: u => { try { return new URL(u).hostname; } catch { return ""; } },
+  okHost(h) { return /(^|\.)riogrande\.rs\.gov\.br$/i.test(h); },
+  add(out, id, title, url) {
+    title = this.clean(title || "");
+    if (!id || !title || title.length < 12) return;
+    const prev = out.get(id);
+    if (!prev || title.length > prev.title.length) out.set(id, { id, title: this.sentence(title.trim()), url });
+  },
+  // links de notícia no HTML: <a href>, rotas soltas em scripts/JSON (sites feitos em JavaScript) e endereços antigos detalhes+hex
+  list(html, base) {
+    const out = new Map(); let m;
+    const rx = /<a\b[^>]*href\s*=\s*["']([^"']*(?:\/noticias?\/\d+|noticias\/detalhes\+)[^"']*)["'][^>]*>([\s\S]*?)<\/a>/gi;
+    while ((m = rx.exec(html))) this.addUrl(out, m[1], base, this.clean(m[2]));
+    const loose = /["'(\s=]((?:https?:\/\/[a-z.]*riogrande\.rs\.gov\.br)?\/noticias?\/\d+(?:\?titulo=[^"'\s<>)\\]+)?)/gi;
+    while ((m = loose.exec(html))) this.addUrl(out, m[1], base, "");
+    for (const it of this.fromJSONText(html, base)) this.add(out, it.id, it.title, it.url);
+    if (!out.size) { // formato desconhecido (ex.: www2): links com "noticia" no caminho e texto de manchete
+      const gen = /<a\b([^>]*)href\s*=\s*["']([^"'#]*noticia[^"'#]*)["']([^>]*)>([\s\S]*?)<\/a>/gi;
+      while ((m = gen.exec(html))) {
+        let url; try { url = new URL(this.ent(m[2]), base); } catch { continue; }
+        if (!this.okHost(url.hostname) || /^\/?noticias\/?$/i.test(url.pathname) && !url.search) continue;
+        if (/[?&](page|pagina|p|start|limitstart)=\d+$/i.test(url.search) && url.pathname.replace(/\/$/, "").endsWith("noticias")) continue;
+        const attr = (m[1] + " " + m[3]).match(/title\s*=\s*["']([^"']{12,})["']/i);
+        const text = this.clean(m[4]), title = text.length >= 20 ? text : attr ? attr[1] : text;
+        if (title.length < 20 || title.split(" ").length < 4) continue;
+        const idm = url.pathname.match(/(\d{2,})/);
+        this.add(out, idm ? idm[1] : url.pathname + url.search, title, url.href);
+      }
+    }
+    return [...out.values()];
+  },
+  addUrl(out, href, base, text) {
+    let url; try { url = new URL(this.ent(href).replace(/\\u002F/gi, "/").replace(/\\\//g, "/"), base); } catch { return; }
+    if (!this.okHost(url.hostname)) return;
+    url.protocol = "https:";
+    const idm = url.pathname.match(/\/noticias?\/(\d+)/) || url.pathname.match(/detalhes\+([0-9a-f]+)/i); if (!idm) return;
+    let title = url.searchParams.get("titulo") || text;
+    if (!title || title.length < 12) { const slug = url.pathname.match(/,,([^/]+?)\.html/); if (slug) title = slug[1].replace(/-/g, " "); }
+    this.add(out, idm[1], title, url.href);
+  },
+  // objetos {id, titulo|title, ...} dentro de JSON (API do site ou dados embutidos na página)
+  pick(o, keys) { for (const k of keys) { const v = o[k]; if (v != null && v !== "") return typeof v === "object" ? (v.rendered || v.url || v.src || null) : v; } return null; },
+  walk(j, base, out = [], depth = 0) {
+    if (!j || typeof j !== "object" || depth > 8 || out.length > 200) return out;
+    if (Array.isArray(j)) { for (const x of j) this.walk(x, base, out, depth + 1); return out; }
+    const id = this.pick(j, ["id", "codigo", "cod", "idNoticia", "noticiaId", "id_noticia"]);
+    const title = this.pick(j, ["titulo", "title", "tituloNoticia", "manchete", "nome"]);
+    if (id != null && typeof title === "string" && this.clean(title).length >= 12) {
+      const link = this.pick(j, ["link", "url", "permalink", "slug"]);
+      let url = null;
+      try { url = link && /^(https?:)?\//.test(link) ? new URL(link, base).href : null; } catch {}
+      if (!url || !this.okHost(this.host(url))) url = new URL("/noticia/" + id + "?titulo=" + encodeURIComponent(this.clean(title)), base).href;
+      const img = this.pick(j, ["imagem", "image", "imagemDestaque", "foto", "capa", "thumbnail", "imagemCapa", "jetpack_featured_media_url"]) || (((j._embedded || {})["wp:featuredmedia"] || [])[0] || {}).source_url;
+      let image = null; try { image = img && typeof img === "string" ? new URL(img, base).href : null; } catch {}
+      const d = this.pick(j, ["dataPublicacao", "data_publicacao", "publicadoEm", "published_at", "date", "data", "dataCadastro", "created_at", "createdAt"]);
+      let date = null; if (typeof d === "string") { const br = d.match(/^(\d{2})\/(\d{2})\/(\d{4})/); const p = new Date(br ? `${br[3]}-${br[2]}-${br[1]}T12:00:00-03:00` : d); if (!isNaN(p)) date = p.toISOString(); }
+      const s = this.pick(j, ["resumo", "subtitulo", "chamada", "descricao", "excerpt", "summary", "lead"]);
+      out.push({ id: String(id), title: this.clean(title), url, image, date, summary: typeof s === "string" ? this.clean(s).slice(0, 280) || null : null });
+    }
+    for (const k in j) if (k !== "_embedded" && k !== "_links" && j[k] && typeof j[k] === "object") this.walk(j[k], base, out, depth + 1);
+    return out;
+  },
+  fromJSONText(txt, base) {
+    const out = [], blocks = [];
+    const t = txt.trim();
+    if (/^[\[{]/.test(t)) blocks.push(t);
+    const rx = /<script\b[^>]*(?:type\s*=\s*["']application\/(?:ld\+)?json["']|id\s*=\s*["']__NEXT_DATA__["'])[^>]*>([\s\S]*?)<\/script>/gi; let m;
+    while ((m = rx.exec(txt))) blocks.push(m[1]);
+    for (const b of blocks) { try { this.walk(JSON.parse(b), base, out); } catch {} }
+    return out;
+  },
+  rss(xml, base) {
+    const out = []; let m; const rx = /<item\b[\s\S]*?<\/item>/gi;
+    const tag = (s, n) => { const x = s.match(new RegExp(`<${n}[^>]*>([\\s\\S]*?)<\\/${n}>`, "i")); return x ? x[1].replace(/^<!\[CDATA\[|\]\]>$/g, "") : null; };
+    while ((m = rx.exec(xml))) {
+      const it = m[0], link = this.clean(tag(it, "link")), title = this.clean(tag(it, "title"));
+      if (!link || !title || !this.okHost(this.host(link))) continue;
+      const p = new Date(this.clean(tag(it, "pubDate")) || ""), desc = tag(it, "description");
+      const img = (it.match(/<(?:media:content|enclosure)[^>]+url\s*=\s*["']([^"']+)["']/i) || [])[1] || null;
+      out.push({ id: (link.match(/\/noticias?\/(\d+)/) || link.match(/detalhes\+([0-9a-f]+)/i) || [0, link])[1], title, url: link, image: img, date: isNaN(p) ? null : p.toISOString(), summary: desc ? this.clean(desc).slice(0, 280) || null : null });
+    }
+    return out;
+  },
+  meta(html, prop) {
+    const tag = html.match(new RegExp(`<meta[^>]+(?:property|name)\\s*=\\s*["']${prop}["'][^>]*>`, "i")); if (!tag) return null;
+    const c = tag[0].match(/content\s*=\s*["']([^"']*)["']/i); return c ? this.ent(c[1]).trim() : null;
+  },
+  article(html, url) {
+    let date = this.meta(html, "article:published_time") || this.meta(html, "date");
+    if (!date) { const t = html.match(/<time[^>]+datetime\s*=\s*["']([^"']+)["']/i); if (t) date = t[1]; }
+    if (!date) { const d = html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>/gi, " ").match(/\b(\d{2})\/(\d{2})\/(20\d{2})\b/); if (d) date = `${d[3]}-${d[2]}-${d[1]}`; }
+    let iso = null; if (date) { const p = new Date(/^\d{4}-\d{2}-\d{2}$/.test(date) ? date + "T12:00:00-03:00" : date); if (!isNaN(p)) iso = p.toISOString(); }
+    let image = this.meta(html, "og:image"); if (image) { try { image = new URL(image, url).href; } catch { image = null; } }
+    const desc = this.meta(html, "og:description") || this.meta(html, "description"), title = this.meta(html, "og:title");
+    return { date: iso, image: image || null, summary: desc ? this.clean(desc).slice(0, 280) : null, title: title ? this.sentence(this.clean(title)) : null };
+  },
+  kind(n) { return this.RX_AV.test(n.title) ? "aviso" : this.RX_EV.test(n.title + " " + (n.summary || "")) ? "evento" : "noticia"; },
+  // páginas e endereços tentados, do mais provável ao menos provável; para no primeiro que der notícias
+  PAGES: ["https://www.riogrande.rs.gov.br/pagina/feed/", "https://www.riogrande.rs.gov.br/pagina/wp-json/wp/v2/posts?per_page=40&_embed=1",
+    "https://www.riogrande.rs.gov.br/pagina/category/noticias/", "https://www2.riogrande.rs.gov.br/noticias", "https://www2.riogrande.rs.gov.br/", "https://riogrande.rs.gov.br/noticias", "https://riogrande.rs.gov.br/", "https://www.riogrande.rs.gov.br/noticias", "https://www.riogrande.rs.gov.br/",
+    "https://www.riogrande.rs.gov.br/pagina/index.php/noticias", "https://www.riogrande.rs.gov.br/consulta/index.php/noticias"],
+  FEEDS: ["https://www.riogrande.rs.gov.br/pagina/category/noticias/feed/", "https://riogrande.rs.gov.br/pagina/feed/", "https://www2.riogrande.rs.gov.br/feed/", "https://www2.riogrande.rs.gov.br/wp-json/wp/v2/posts?per_page=40&_embed=1", "https://www2.riogrande.rs.gov.br/noticias?format=feed&type=rss",
+    "https://www2.riogrande.rs.gov.br/rss", "https://www2.riogrande.rs.gov.br/api/noticias", "https://riogrande.rs.gov.br/feed", "https://riogrande.rs.gov.br/rss", "https://riogrande.rs.gov.br/wp-json/wp/v2/posts?per_page=40&_embed=1",
+    "https://riogrande.rs.gov.br/api/noticias", "https://riogrande.rs.gov.br/api/noticia"],
+  // site feito em JavaScript: procura no código do site o endereço da API de notícias
+  async apiFromScripts(html, base) {
+    const srcs = [...html.matchAll(/<script\b[^>]*src\s*=\s*["']([^"']+\.js[^"']*)["']/gi)].map(m => { try { return new URL(m[1], base).href; } catch { return null; } })
+      .filter(u => u && this.okHost(this.host(u))).slice(0, 4);
+    const found = new Set();
+    for (const s of srcs) {
+      let js; try { js = await this.text(s, 12000); } catch { continue; }
+      for (const m of js.matchAll(/["'`]((?:https?:\/\/[a-z0-9.-]+)?\/[a-z0-9_\/.-]*(?:api|wp-json|graphql)[a-z0-9_\/.-]*noticia[a-z0-9_\/.-]*)["'`]/gi)) found.add(m[1]);
+      for (const m of js.matchAll(/["'`](https?:\/\/[a-z0-9.-]*api[a-z0-9.-]*\.[a-z]{2,}[a-z0-9_\/.-]*)["'`]/gi)) { found.add(m[1].replace(/\/$/, "") + "/noticias"); found.add(m[1].replace(/\/$/, "") + "/noticia"); }
+    }
+    return [...found].slice(0, 8).map(p => { try { return new URL(p, base).href; } catch { return null; } }).filter(Boolean);
+  },
+  async items() {
+    const found = new Map(), extra = new Map(), take = (arr, src) => { for (const n of arr) { if (!found.has(n.id)) found.set(n.id, n); if (n.date || n.image || n.summary) extra.set(n.id, n); } };
+    const shells = [];
+    const pages = await Promise.all(this.PAGES.map(u => this.text(u).catch(() => null)));
+    for (const [k, u] of this.PAGES.entries()) {
+      const html = pages[k]; if (html == null) continue;
+      const head = html.slice(0, 2000).trim();
+      const got = /<rss|<feed|<item>/i.test(head) ? this.rss(html, u) : /^[\[{]/.test(head) ? (() => { try { return this.walk(JSON.parse(html), u); } catch { return []; } })() : this.list(html, u);
+      this.log.push(u.replace(/^https?:\/\//, "") + ": " + got.length + " notícias na página");
+      take(got); if (found.size >= 8) break;
+      if (!got.length) shells.push([html, u]);
+    }
+    if (found.size < 3) {
+      const tries = [...this.FEEDS];
+      for (const [html, u] of shells.slice(0, 1)) try { tries.unshift(...await this.apiFromScripts(html, u)); } catch {}
+      for (const u of tries) {
+        let t; try { t = await this.text(u, 10000); } catch { continue; }
+        const got = /<rss|<feed|<item>/i.test(t.slice(0, 2000)) ? this.rss(t, u) : (() => { try { return this.walk(JSON.parse(t), u); } catch { return []; } })();
+        this.log.push(u.replace(/^https?:\/\//, "") + ": " + got.length + " notícias");
+        take(got); if (found.size) break;
+      }
+    }
+    return { found, extra };
+  },
+  async news() {
+    if (this.busy) return; this.busy = true; this.log = [];
+    try {
+      const { found, extra } = await this.items();
+      if (!found.size) { D.newsDiag = this.log.filter(l => /^www2\.riogrande\.rs\.gov\.br\/(noticias)?:|^riogrande\.rs\.gov\.br\/noticias:|^www\.riogrande\.rs\.gov\.br\/pagina\/feed\/:/.test(l)).slice(0, 3); return; }
+      const known = new Map(((D.news && D.news.items) || []).map(n => [n.id, n]));
+      const list = [...found.values()].sort((a, b) => (b.date || "").localeCompare(a.date || "") || (+b.id || 0) - (+a.id || 0) || String(b.id).localeCompare(a.id)).slice(0, 40);
+      let generic = null; // página que só tem o "esqueleto" (site em JavaScript): título e resumo iguais em todas
+      const out = await Promise.all(list.map(async (n, i) => {
+        const k = known.get(n.id), x = extra.get(n.id);
+        let a = k && k.date ? k : x && x.date ? x : null;
+        if (!a && i < 16) { try { a = this.article(await this.text(n.url, 10000), n.url); } catch {} }
+        return { n, a };
+      }));
+      const titles = out.map(o => o.a && o.a.title).filter(Boolean);
+      if (titles.length > 2 && new Set(titles).size === 1) generic = titles[0];
+      const items = out.map(({ n, a }) => {
+        if (a && generic && a.title === generic) a = { ...a, title: null, summary: null, image: a.image && out.filter(o => o.a && o.a.image === a.image).length > 2 ? null : a.image };
+        const it = { id: n.id, url: n.url, title: a && a.title && a.title.length >= n.title.length && !/^not[ií]cias\b/i.test(a.title) ? a.title : n.title,
+          date: (a && a.date) || n.date || null, image: (a && a.image) || n.image || null, summary: (a && a.summary) || n.summary || null };
+        return { ...it, kind: this.kind(it), source: { kind: "prefeitura", name: "Prefeitura do Rio Grande", url: n.url } };
+      });
+      items.sort((a, b) => (b.date || "").localeCompare(a.date || "") || (+b.id || 0) - (+a.id || 0));
+      D.news = { at: new Date().toISOString(), state: "ok", items, direct: true }; store.set("c:news", D.news); delete D.errors.news; D.newsDiag = null;
+    } finally { this.busy = false; }
+  },
+};
+
+/* ---------------- horários e ônibus ---------------- */
+// viagens que valem para "agora": as de hoje e as de ontem que passam da meia-noite
+function tripsNow(ln, now) {
+  const out = [], today = ln.trips[dkey(now)] || [], yest = ln.trips[dkey(addDays(now, -1))] || [];
+  for (const t of today) out.push({ pat: ln.pats[t[0]], dep: t[1], offs: t[2], id: t[3] });
+  for (const t of yest) if (t[1] + t[2][t[2].length - 1] >= 1440) out.push({ pat: ln.pats[t[0]], dep: t[1] - 1440, offs: t[2], id: t[3] });
+  return out;
+}
+const hasSchedule = () => LINES.some(ln => Object.keys(ln.trips).length);
+function firstTomorrow(ln, stopId, now) {
+  for (let k = 1; k <= 7; k++) {
+    const list = ln.trips[dkey(addDays(now, k))] || [];
+    for (const t of list) { const pat = ln.pats[t[0]], i = pat.stops.findIndex(s => s.id === stopId); if (i >= 0 && i < pat.stops.length - 1) return { k, at: t[1] + t[2][i] }; }
+  }
+  return null;
+}
+
+const Live = {
+  buses: new Map(), // id -> ônibus ao vivo
+  ingest() {
+    const L = D.live && D.live.vehicles;
+    if (!L || !L.vehicles) return;
+    const seen = new Set(), recv = Date.now();
+    const upd = new Map((L.updates || []).map(u => [u.tripId, u]));
+    for (const v of L.vehicles) {
+      if (v.ts && Date.now() / 1000 - v.ts > 300) continue; // posição com mais de 5 min: não mostra
+      const trip = v.tripId ? TRIPIDX.get(v.tripId) : null;
+      let ln = trip ? trip.ln : LINES.find(l => l.id === v.routeId);
+      if (!ln) continue;
+      const pos = [v.lat, v.lon];
+      let pat = trip ? trip.pat : null, pr = null;
+      if (!pat) { // sem viagem: escolhe o padrão do sentido mais próximo da posição
+        let best = null;
+        for (const p of ln.pats) { if (v.dir != null && p.dir !== v.dir) continue; const q = project(p, pos); if (!best || q.d < best.q.d) best = { p, q }; }
+        if (!best) continue; pat = best.p; pr = best.q;
+      } else pr = project(pat, pos);
+      const id = "v" + (v.vehicleId || v.id); seen.add(id);
+      const prev = this.buses.get(id);
+      let speed = v.speed != null ? v.speed * 3.6 : null; // km/h
+      if (speed == null && prev && prev.pat === pat && v.ts && prev.ts && v.ts > prev.ts) speed = Math.max(0, (pr.at - prev.at0) / ((v.ts - prev.ts) / 3600));
+      if (speed == null) speed = prev ? prev.speed : 0;
+      const b = { id, car: v.label || v.vehicleId || v.id, line: ln, pat, dir: pat.dir, at0: pr.at, off: pr.d, pos0: pos, ts: v.ts, recv,
+        speed: Math.min(60, speed || 0), bearing: v.bearing, tripId: v.tripId, trip: trip && dkeyMatches(trip) ? trip : null, upd: upd.get(v.tripId) || null, stopId: v.stopId };
+      this.buses.set(id, b);
+    }
+    for (const k of this.buses.keys()) if (!seen.has(k)) this.buses.delete(k);
+  },
+  // posição atual: anda pelo trajeto na velocidade medida por até 25 s depois do último GPS
+  list(now) {
+    const out = [];
+    for (const b of this.buses.values()) {
+      const dt = Math.min(25, Math.max(0, (now - b.recv) / 1000));
+      const at = b.off < 0.08 ? Math.min(b.pat.len, b.at0 + b.speed * dt / 3600) : b.at0;
+      const pos = b.off < 0.08 ? posAt(b.pat, at) : b.pos0, si = segAt(b.pat, at);
+      const hd = b.bearing != null ? b.bearing : bearing(b.pat.pts[si - 1], b.pat.pts[si]);
+      out.push({ ...b, at, f: at / b.pat.len, pos, hd });
+    }
+    return out;
+  },
+  // atraso em minutos (positivo = atrasado) quando a viagem é conhecida
+  delay(b, t) {
+    if (!b.trip) return null;
+    const offs = b.trip.offs, st = b.pat.stops;
+    let i = st.findIndex(s => s.at > b.at); if (i < 0) i = st.length - 1;
+    const a = st[Math.max(0, i - 1)], c = st[i], k = c.at > a.at ? (b.at - a.at) / (c.at - a.at) : 0;
+    const sched = b.trip.dep + offs[Math.max(0, i - 1)] + (offs[i] - offs[Math.max(0, i - 1)]) * Math.max(0, Math.min(1, k));
+    return t - sched;
+  },
+  ahead(b, now) {
+    const t = nowMin(new Date(now)), dl = this.delay(b, t), out = [];
+    for (let i = 0; i < b.pat.stops.length; i++) {
+      const s = b.pat.stops[i]; if (s.at <= b.at + 0.02) continue;
+      let eta = null;
+      const u = b.upd && b.upd.stops.find(x => x.stopId === s.id);
+      const ut = u && ((u.arr && u.arr.time) || (u.dep && u.dep.time));
+      if (ut) eta = (ut * 1000 - now) / 60000;
+      else if (b.trip && dl != null) eta = b.trip.dep + b.trip.offs[i] + dl - t;
+      else eta = (s.at - b.at) / Math.max(12, b.speed || 18) * 60;
+      out.push({ id: s.id, eta: Math.max(0, eta) });
+    }
+    return out;
+  },
+};
+/* Ônibus SIMULADOS: onde o ônibus deveria estar agora pela tabela (oficial, ou a estimada da rede simulada).
+   Não usa GPS de ninguém: é só a conta horário × trajeto. Aparece sempre com a etiqueta SIMULADO. */
+const Sim = {
+  buses(now) {
+    const t = nowMin(now), out = [];
+    for (const ln of LINES) for (const tr of tripsNow(ln, now)) {
+      const o = tr.offs, el = t - tr.dep;
+      if (el < 0 || el > o[o.length - 1]) continue;
+      let i = 1; while (i < o.length - 1 && o[i] < el) i++;
+      const st = tr.pat.stops, k = o[i] > o[i - 1] ? Math.max(0, Math.min(1, (el - o[i - 1]) / (o[i] - o[i - 1]))) : 1;
+      const at = st[i - 1].at + (st[i].at - st[i - 1].at) * k, si = segAt(tr.pat, at);
+      out.push({ id: `s${ln.id}-${tr.pat.dir}-${Math.round(tr.dep)}`, sim: true, car: "simulado", line: ln, pat: tr.pat, dir: tr.pat.dir,
+        at, f: at / tr.pat.len, pos: posAt(tr.pat, at), hd: bearing(tr.pat.pts[si - 1], tr.pat.pts[si]), speed: 0,
+        trip: { dep: tr.dep, offs: o }, tripId: tr.id, upd: null, ts: null, dep: tr.dep });
+    }
+    return out;
+  },
+};
+const simNote = () => D.simLines ? "Rede, horários e posições ESTIMADOS (simulação). Não é o rastreador real nem a tabela oficial."
+  : "Posição estimada pela tabela oficial. Não é o rastreador real: o GPS entra quando a prefeitura liberar.";
+const simBan = () => `<div class="simban"><b>SIMULADO</b><span>${simNote()}</span></div>`;
+
+/* Embaixador: horários oficiais (site da empresa) e posição SIMULADA na estrada pela duração da viagem. */
+const embPts = { ida: "rgc", volta: "pel" };
+function embList(ic, dir, day) {
+  return ((ic.dirs[dir] || {})[day] || []).map(x => Array.isArray(x) ? { dep: hm(x[0]), dur: x[1] || ic.duration || 90, n: x[2] || 1 } : { dep: hm(x), dur: ic.duration || 90, n: 1 })
+    .sort((a, b) => a.dep - b.dep);
+}
+let EMBPAT = null;
+function embPat(dir) {
+  const r = D.embLocal && D.embLocal.route; if (!r || !r.shape) return null;
+  if (!EMBPAT) EMBPAT = {};
+  if (!EMBPAT[dir]) {
+    const pts = dir === "ida" ? r.shape : [...r.shape].reverse(), cum = [0];
+    for (let k = 1; k < pts.length; k++) cum.push(cum[k - 1] + dist(pts[k - 1], pts[k]));
+    EMBPAT[dir] = { pts, cum, len: cum[cum.length - 1] || 1 };
+  }
+  return EMBPAT[dir];
+}
+const EmbSim = {
+  trips(now) {
+    const ic = intercity(); if (!ic) return [];
+    const t = nowMin(now), out = [];
+    for (const dir of ["ida", "volta"]) {
+      const today = embList(ic, dir, dayKey(now)), yest = embList(ic, dir, dayKey(addDays(now, -1))).map(x => ({ ...x, dep: x.dep - 1440 }));
+      for (const x of [...yest, ...today]) {
+        const el = t - x.dep; if (el < 0 || el > x.dur) continue;
+        const pat = embPat(dir), f = el / x.dur, at = pat ? f * pat.len : 0, si = pat ? segAt(pat, at) : 0;
+        out.push({ id: `e${dir}${Math.round(x.dep)}`, sim: true, emb: true, dir, dep: x.dep, dur: x.dur, n: x.n, f, left: x.dur - el,
+          pos: pat ? posAt(pat, at) : null, hd: pat ? bearing(pat.pts[si - 1], pat.pts[si]) : 0,
+          from: ic.dirs[dir].where, to: ic.dirs[dir].to || (dir === "ida" ? "Pelotas" : "Rio Grande") });
+      }
+    }
+    return out;
+  },
+};
+function dkeyMatches(trip) { const n = new Date(); return trip.date === dkey(n) || trip.date === dkey(addDays(n, -1)); }
+const liveOn = () => D.live && D.live.vehicles && D.live.vehicles.state === "ok" && Date.now() - D.liveAt < 90e3;
+
+const Provider = {
+  buses(now) { return liveOn() ? Live.list(now) : Sim.buses(now); },
+  arrivals(stopId, now, horizon = 150) {
+    const t = nowMin(now), out = [], live = liveOn() ? Live.list(now) : [];
+    const liveByTrip = new Map(live.filter(b => b.tripId).map(b => [b.tripId, b]));
+    for (const ln of linesAt(stopId)) {
+      for (const tr of tripsNow(ln, now)) {
+        const st = tr.pat.stops;
+        for (let i = 0; i < st.length - 1; i++) {
+          if (st[i].id !== stopId) continue;
+          const sched = tr.dep + tr.offs[i];
+          let at = sched, bus = liveByTrip.get(tr.id) || null, liveEta = null;
+          if (bus) {
+            if (bus.at > st[i].at + 0.05) continue; // já passou
+            const a = Live.ahead(bus, +now).find(x => x.id === stopId);
+            if (a) { liveEta = a.eta; at = t + a.eta; }
+          }
+          const eta = at - t;
+          if (eta < -0.5 || eta > horizon) continue;
+          out.push({ line: ln, pat: tr.pat, dir: tr.pat.dir, dep: tr.dep, sched, at, eta, live: !!bus && liveEta != null, bus,
+            kmAway: bus ? Math.max(0, st[i].at - bus.at) : null });
+        }
+      }
+    }
+    // ônibus ao vivo sem viagem conhecida também aparecem, pela distância
+    for (const b of live) {
+      if (b.tripId && TRIPIDX.has(b.tripId)) continue;
+      const s = b.pat.stops.find(x => x.id === stopId); if (!s || s.at <= b.at) continue;
+      const a = Live.ahead(b, +now).find(x => x.id === stopId); if (!a || a.eta > horizon) continue;
+      out.push({ line: b.line, pat: b.pat, dir: b.dir, dep: null, sched: null, at: t + a.eta, eta: a.eta, live: true, bus: b, kmAway: s.at - b.at });
+    }
+    return out.sort((a, b) => a.eta - b.eta);
+  },
+};
+function busWhere(b, now) {
+  const ah = Live.ahead(b, +now), next = ah[0];
+  const prev = [...b.pat.stops].reverse().find(s => s.at <= b.at + 0.02);
+  if (!next) return { text: "chegando no ponto final", next: null };
+  const text = next.eta < 1 ? "chegando em " + stopName(next.id) : prev && b.at - prev.at < 0.08 ? "saindo de " + stopName(prev.id)
+    : prev ? "entre " + shortName(prev.id) + " e " + shortName(next.id) : "indo para " + stopName(next.id);
+  return { text, next, eta: next.eta };
+}
+const gpsAge = b => b.ts ? Math.max(0, Math.round(Date.now() / 1000 - b.ts)) : null;
+
+/* ---------------- estado ---------------- */
+const state = {
+  view: null, myStop: store.get("myStop", null), me: null,
+  filter: store.get("filter", {}), showEv: store.get("showEv", true), busLine: "todas",
+  embDir: store.get("embDir", "ida"), embDay: null, showEmb: store.get("showEmb", true), cidTab: "agenda", prefKind: "todas",
+};
+const fixMyStop = () => { if (state.myStop && !STOPS[state.myStop]) state.myStop = null; if (!state.myStop && state.me && LINES.length) state.myStop = nearestStop(state.me.pos); };
+
+/* ---------------- peças de tela ---------------- */
+function etaHTML(eta, now, live) {
+  const cls = live ? " live-eta" : "";
+  if (eta < 1) return `<div class="eta now${cls}"><b>CHEGANDO</b></div>`;
+  if (eta >= 60) return `<div class="eta${cls}"><b>${fmt(nowMin(now) + eta)}</b></div>`;
+  return `<div class="eta${cls}"><b>${Math.floor(eta)}</b><span>MIN</span></div>`;
+}
+function pickRows(list, limit) { const seen = {}, out = []; for (const a of list) { const k = a.line.id + a.dir; seen[k] = (seen[k] || 0) + 1; if (seen[k] <= 2) out.push(a); if (out.length >= limit) break; } return out; }
+function rowSub(a) {
+  if (a.live) {
+    const lag = a.sched != null ? Math.round(a.at - a.sched) : null;
+    return `<span class="gps">GPS</span> a ${km(Math.max(0, a.kmAway))}${lag != null && Math.abs(lag) >= 2 ? ` · ${lag > 0 ? lag + " min atrasado" : -lag + " min adiantado"}` : ""}`;
+  }
+  if (D.simLines) return `<span class="simt">SIMULADO</span> horário estimado · sai de ${esc(shortName(a.pat.first))} às ${fmt(a.dep)}`;
+  return `tabela · sai de ${esc(shortName(a.pat.first))} às ${fmt(a.dep)}`;
+}
+function rowHTML(a, now) {
+  return `<li class="row"><span class="chip" style="--c:${cv(a.line.color)}">${esc(a.line.code)}</span>
+    <div><div class="d">→ ${esc(a.pat.dest)}</div><div class="s">${rowSub(a)}</div></div>${etaHTML(a.eta, now, a.live)}</li>`;
+}
+function noBusHTML(stopId, now) {
+  const parts = linesAt(stopId).map(ln => { const f = firstTomorrow(ln, stopId, now); return f ? `${esc(ln.code)}: ${f.k === 1 ? "amanhã" : SEMANA[addDays(now, f.k).getDay()]} às ${fmt(f.at)}` : null; }).filter(Boolean);
+  return `<li class="empty">Sem mais ônibus hoje nesta parada.${parts.length ? "<br>" + parts.join(" · ") : ""}</li>`;
+}
+const evStart = e => e.start ? new Date(e.start) : null;
+function evWhen(e, now) {
+  const s = evStart(e); if (!s) return "";
+  const en = e.end ? new Date(e.end) : new Date(s.getTime() + 6 * 3600e3);
+  if (s <= now && now <= en) return "acontecendo agora";
+  return dayLabel(s, now) + (e.hasTime ? " · " + hhmm(s) : "");
+}
+const upcoming = now => ((D.events && D.events.items) || []).filter(e => e.start && new Date(e.end || new Date(new Date(e.start).getTime() + 6 * 3600e3)) >= now);
+function evCard(e, now) {
+  const s = evStart(e);
+  return `<button type="button" class="panel ev" data-ev="${esc(e.id)}" style="--cc:${cv(e.source.kind === "prefeitura" ? "--c-pref" : "--c-festa")}">
+    ${e.image ? `<div class="date img" style="background-image:url('${esc(e.image)}')"><b>${s.getDate()}</b><span>${MESES[s.getMonth()]}</span></div>` : `<div class="date"><b>${s.getDate()}</b><span>${MESES[s.getMonth()]}</span></div>`}
+    <div><div class="t">${esc(e.title)}</div><div class="p">${esc(e.place || "")}</div>
+      <div class="w">${esc(evWhen(e, now))}</div><div class="m">${srcTag(e.source)}</div></div></button>`;
+}
+function newsCard(n) {
+  const k = n.kind === "aviso" ? '<span class="kd k-av">AVISO</span>' : n.kind === "evento" ? '<span class="kd k-ev">EVENTO</span>' : "";
+  return `<a class="panel nw" href="${esc(n.url)}" target="_blank" rel="noopener">${n.image ? `<img src="${esc(n.image)}" alt="" loading="lazy">` : ""}
+    <div class="m">${k}${srcTag(n.source, n.date ? dayLabel(new Date(n.date), new Date()) : "")}</div>
+    <div class="t">${esc(n.title)}</div>${n.summary ? `<div class="x">${esc(n.summary)}</div>` : ""}<div class="m">Ler no site da prefeitura ${I.ext}</div></a>`;
+}
+function busTo(pos) {
+  if (!pos || !LINES.length) return null;
+  const st = nearestStop(pos), d = dist(pos, STOPS[st].pos);
+  if (d > 3) return null;
+  return { st, d, html: `${linesAt(st).map(l => `<span class="chip" style="--c:${cv(l.color)}">${esc(l.code)}</span>`).join(" ")} até ${esc(stopName(st))}${d < 0.08 ? ", fica do lado da parada" : `, depois ${km(d)} a pé (${walkMin(d)} min)`}` };
+}
+const latestAviso = () => { const items = (D.news && D.news.items) || []; return items.find(n => n.kind === "aviso" && n.date && Date.now() - new Date(n.date) < 3 * 864e5) || null; };
+
+/* ================================================================
+   INÍCIO
+   ================================================================ */
+const Inicio = {
+  mount() {
+    $("#v-inicio").innerHTML = `<div class="wrap">
+      ${head("RG", "Rio Grande com você", "Ônibus, horários e a cidade")}
+      <div id="iAlert"></div><div id="iSim"></div>
+      <section class="panel stop" aria-label="Sua parada" id="iStopBox"></section>
+      <section class="sec" id="iLinesSec"><div class="sec-h"><h2 id="iLinesH">Linhas</h2><div class="legend"><span>▲ IDA</span><span>▼ VOLTA</span></div></div>
+        <div class="sec" id="iLines"></div></section>
+      <section class="sec"><div class="sec-h"><h2>Na cidade</h2><button class="link" type="button" id="iAllEv">Ver agenda</button></div>
+        <div class="carousel" id="iEv"></div></section>
+      <div id="iEmbBox"></div>
+      <button class="panel fontes" type="button" data-fontes><span>Fontes e atualização</span><span id="iSrc"></span></button>
+    </div>`;
+    $("#iAllEv").onclick = () => { state.cidTab = "agenda"; go("cidade"); };
+    $("#iAlert").onclick = () => { state.cidTab = "prefeitura"; state.prefKind = "aviso"; go("cidade"); };
+    $("#iEv").onclick = e => { const b = e.target.closest("[data-ev]"); if (b) openEvent(b.dataset.ev); };
+    $("#iEmbBox").onclick = () => go("embaixador");
+    $("#iStopBox").onclick = e => {
+      if (e.target.closest("#iChange")) openStopPicker();
+      else if (e.target.closest("#iNear")) locate(true);
+      else if (e.target.closest("#iMap")) { go("mapa"); if (state.myStop) focusStop(state.myStop); }
+      else if (e.target.closest("#iLate")) openLate({ stop: state.myStop });
+    };
+    $("#iLines").onclick = e => {
+      const card = e.target.closest(".lc"); if (!card) return;
+      const dot = e.target.closest(".sd"); if (dot) { setMyStop(dot.dataset.stop); return; }
+      go("mapa"); focusLine(card.dataset.line);
+    };
+    this.mountLines(); this.mounted = true;
+  },
+  mountLines() {
+    const box = $("#iLines"); if (!box) return;
+    box._h = null;
+    setHTML(box, LINES.map(ln => { const p = ln.main; return `<div class="panel lc" data-line="${esc(ln.id)}" style="--c:${cv(ln.color)}" role="button" tabindex="0" aria-label="${esc(ln.name)}: abrir no mapa">
+      <div class="lc-top"><span class="chip" style="--c:${cv(ln.color)}">${esc(ln.code)}</span><span class="n">${esc(ln.name)}</span><span class="r"><span class="live"></span><span class="cnt"></span></span></div>
+      <div class="strip"><div class="track"></div>${p.stops.map(s => `<button type="button" class="sd" data-stop="${esc(s.id)}" style="left:${(s.f * 100).toFixed(2)}%" aria-label="Definir ${esc(stopName(s.id))} como minha parada"></button>`).join("")}</div>
+      <div class="lbls"><span>${esc(shortName(p.first))}</span><span class="m"></span><span>${esc(shortName(p.last))}</span></div></div>`; }).join(""));
+    $("#iLinesSec").hidden = !LINES.length;
+  },
+  update() {
+    const now = new Date(); fixMyStop();
+    const av = latestAviso();
+    setHTML($("#iAlert"), av ? `<button type="button" class="alert" style="--sev:var(--warn)"><span class="lv">AVISO</span><span class="tx">${esc(av.title)}</span><span class="lv" style="color:var(--muted)">›</span></button>` : "");
+    // parada
+    let box;
+    if (!LINES.length) {
+      box = waitBox("Linhas e horários oficiais", D.errors.bundle === "sem conexão" && !D.bundle
+        ? "Sem conexão com o servidor do app agora. Assim que voltar, as linhas aparecem aqui."
+        : "Aguardando a prefeitura liberar as linhas, paradas e horários oficiais (GTFS). Nada aqui é inventado: quando chegar, aparece sozinho.");
+    } else if (!state.myStop) {
+      box = `<div class="stop-h"><div class="t"><div class="eyebrow">Sua parada</div><div class="nm">Escolha a sua parada</div></div></div>
+        <div class="acts"><button class="btn grow" type="button" id="iNear">${I.pin} Mais perto de mim</button><button class="btn pri grow" type="button" id="iChange">Escolher na lista</button></div>`;
+    } else {
+      const rows = pickRows(Provider.arrivals(state.myStop, now), 4);
+      let hero = "", rest = "";
+      if (rows.length) {
+        const h = rows[0], pct = h.eta < 1 ? 1 : Math.max(0.04, 1 - Math.min(h.eta, 30) / 30), C = 2 * Math.PI * 40;
+        const val = h.eta < 1 ? '<b class="now">CHEGANDO</b>' : h.eta >= 60 ? `<div><b style="font-size:22px">${fmt(h.at)}</b></div>` : `<div><b>${Math.floor(h.eta)}</b><span>MIN</span></div>`;
+        hero = `<div class="hero"><div class="ring${h.live ? " lv" : ""}" style="--c:${cv(h.line.color)}"><svg viewBox="0 0 92 92" aria-hidden="true"><circle class="bgc" cx="46" cy="46" r="40"/><circle class="fgc" cx="46" cy="46" r="40" stroke-dasharray="${C.toFixed(1)}" stroke-dashoffset="${(C * (1 - pct)).toFixed(1)}"/></svg>
+          <div class="v">${val}</div></div>
+          <div class="info"><div class="eyebrow">${h.live ? "Próximo · GPS ao vivo" : D.simLines ? "Próximo · estimado (simulado)" : "Próximo · pela tabela"}</div><div class="dest"><span class="chip" style="--c:${cv(h.line.color)}">${esc(h.line.code)}</span>→ ${esc(h.pat.dest)}</div>
+          <div class="sub">${rowSub(h)}</div></div></div>`;
+        rest = rows.slice(1).map(a => rowHTML(a, now)).join("");
+      } else rest = noBusHTML(state.myStop, now);
+      const me = state.me ? " · " + km(dist(state.me.pos, STOPS[state.myStop].pos)) + " de você" : "";
+      box = `<div class="stop-h"><div class="t"><div class="eyebrow">Sua parada${me}</div><div class="nm">${esc(stopName(state.myStop))}</div></div>
+          <button class="btn-ghost" type="button" id="iChange">Trocar</button></div>${hero}<ul class="rows">${rest}</ul>
+        <div class="acts"><button class="btn grow late" type="button" id="iLate">${I.clock} Vou me atrasar</button><button class="btn pri grow" type="button" id="iMap">${I.map} Ver no mapa</button></div>
+        <div class="acts" style="padding-top:0"><button class="btn grow" type="button" id="iNear">${I.pin} Parada mais perto</button></div>`;
+    }
+    setHTML($("#iStopBox"), box);
+    setHTML($("#iSim"), LINES.length && !liveOn() ? simBan() : "");
+    // faixas das linhas
+    const buses = Provider.buses(now), live = liveOn();
+    $("#iLinesH").textContent = live ? "Linhas ao vivo" : "Linhas · simulação";
+    for (const card of $$("#iLines .lc")) {
+      const ln = LINES.find(l => l.id === card.dataset.line); if (!ln) continue;
+      const strip = card.querySelector(".strip"), bs = buses.filter(b => b.line === ln && b.pat === ln.main);
+      const all = buses.filter(b => b.line === ln).length;
+      card.querySelector(".cnt").textContent = live ? (all ? all + " rodando" : "nenhum no GPS") : (all ? all + " simulados" : "nenhum agora");
+      card.querySelectorAll(".sd").forEach(d => d.classList.toggle("mine", d.dataset.stop === state.myStop));
+      const mine = ln.main.stops.find(s => s.id === state.myStop);
+      card.querySelector(".lbls .m").textContent = mine ? shortName(mine.id) : "";
+      strip._b = strip._b || new Map(); const seen = new Set();
+      for (const b of bs) {
+        seen.add(b.id); let el = strip._b.get(b.id);
+        if (!el) { el = document.createElement("div"); el.className = "bz ida" + (b.sim ? " sim" : ""); el.innerHTML = I.bus; strip.appendChild(el); strip._b.set(b.id, el); }
+        el.style.left = (b.f * 100).toFixed(2) + "%";
+      }
+      for (const [k, el] of strip._b) if (!seen.has(k)) { el.remove(); strip._b.delete(k); }
+    }
+    const ev = upcoming(now).slice(0, 6);
+    setHTML($("#iEv"), ev.length ? ev.map(e => evCard(e, now)).join("") : `<p class="note">${D.events ? "Nenhuma festa ou evento confirmado pelas fontes nos próximos dias." : "Carregando a agenda…"}</p>`);
+    // Embaixador
+    const ic = intercity(), n = ic ? embNext(ic, "ida", now) : null;
+    setHTML($("#iEmbBox"), ic ? `<button class="panel embt" type="button"><span class="chip" style="--c:var(--emb)">EMB</span>
+      <div class="i"><div style="font-weight:700">Embaixador → Pelotas</div><div class="note">${n ? "próximo às " + fmt(n.dep) + " · " + esc(ic.dirs.ida.where) : "sem mais saídas hoje"}</div></div><div>${n ? etaHTML(n.eta, now) : ""}</div></button>` : "");
+    const st = D.status ? D.status.sources : null;
+    setHTML($("#iSrc"), st ? `${st.filter(s => s.state === "ok").length} de ${st.length} ligadas` : D.online === false ? "sem conexão" : "");
+  },
+};
+
+/* ================================================================
+   ÔNIBUS
+   ================================================================ */
+const Onibus = {
+  mount() {
+    $("#v-onibus").innerHTML = `<div class="wrap">${head('<span id="oN">0</span>', "Rodando agora", '<span id="oSub"></span>')}
+      <div class="chips" id="oChips" role="group" aria-label="Linha"></div><div id="oList"></div></div>`;
+    $("#oChips").onclick = e => { const b = e.target.closest("[data-bl]"); if (!b) return; state.busLine = b.dataset.bl; this.update(); };
+    $("#oList").onclick = e => { const b = e.target.closest("[data-bus]"); if (b) followBus(b.dataset.bus); const m = e.target.closest("[data-emb]"); if (m) openEmbBus(m.dataset.emb); };
+    this.mounted = true;
+  },
+  update() {
+    const now = new Date(), all = Provider.buses(now);
+    $("#oN").textContent = all.length;
+    const live = liveOn();
+    $("#oSub").textContent = live ? `${all.length} ônibus no GPS · atualizado ${ago(D.live.vehicles.at)}` : LINES.length ? `${all.length} ônibus SIMULADOS · não é o rastreio real` : "Rastreio ao vivo";
+    setHTML($("#oChips"), LINES.length ? `<button class="fc" type="button" data-bl="todas" aria-pressed="${state.busLine === "todas"}">Todas</button>` +
+      LINES.map(ln => `<button class="fc" type="button" data-bl="${esc(ln.id)}" aria-pressed="${state.busLine === ln.id}" style="--c:${cv(ln.color)}"><i></i>${esc(ln.code)} ${esc(ln.name)}</button>`).join("") : "");
+    if (!live && !LINES.length) {
+      const st = D.live && D.live.vehicles ? D.live.vehicles.state : null;
+      setHTML($("#oList"), waitBox("Rastreio ao vivo ainda não liberado",
+        st === "erro" ? "O servidor de rastreio oficial não respondeu agora. Tentando de novo a cada 10 segundos."
+          : "A posição dos ônibus vem do GPS oficial da operadora, e o acesso depende da prefeitura. Assim que for liberado, todos os ônibus aparecem aqui e no mapa, com o número do carro e a última atualização.",
+        LINES.length && hasSchedule() ? '<div class="x" style="margin-top:8px">Enquanto isso, a tela Início mostra a hora de cada ônibus pela tabela oficial.</div>' : ""));
+      return;
+    }
+    const list = all.filter(b => state.busLine === "todas" || b.line.id === state.busLine)
+      .sort((a, b) => a.line.code.localeCompare(b.line.code, "pt", { numeric: true }) || a.dir - b.dir || b.at - a.at);
+    const emb = live ? [] : EmbSim.trips(now);
+    setHTML($("#oList"), (live ? "" : simBan() + '<div style="height:10px"></div>') + (list.length ? `<ul class="panel bl">${list.map(b => {
+      const w = busWhere(b, now), age = gpsAge(b);
+      if (b.sim) return `<li><button class="br" type="button" data-bus="${esc(b.id)}" style="--c:${cv(b.line.color)}"><span class="bi">${I.bus}</span>
+        <span><span class="ln">${esc(b.line.code)} ${esc(b.line.name)}</span><br><span class="dr">indo para ${esc(b.pat.dest)}</span></span>
+        <span class="car"><span class="simt">SIMULADO</span><br><b>${fmt(b.dep)}</b></span>
+        <span class="at">${esc(w.text)}${w.next && w.eta >= 1 ? ` · ${esc(shortName(w.next.id))} em ${Math.round(w.eta)} min` : ""} · posição estimada</span></button></li>`;
+      return `<li><button class="br" type="button" data-bus="${esc(b.id)}" style="--c:${cv(b.line.color)}"><span class="bi">${I.bus}</span>
+        <span><span class="ln">${esc(b.line.code)} ${esc(b.line.name)}</span><br><span class="dr">indo para ${esc(b.pat.dest)}</span></span>
+        <span class="car">CARRO<br><b>${esc(b.car)}</b></span>
+        <span class="at">${esc(w.text)}${w.next && w.eta >= 1 ? ` · ${esc(shortName(w.next.id))} em ${Math.round(w.eta)} min` : ""}${age != null ? ` · GPS há ${age < 60 ? age + " s" : Math.round(age / 60) + " min"}` : ""}</span></button></li>`; }).join("")}</ul>`
+      : `<p class="panel empty" style="padding:16px">${live ? "Nenhum ônibus desta linha no GPS agora." : "Nenhum ônibus desta linha rodando agora pelo horário."}</p>`)
+      + (state.busLine === "todas" && emb.length ? `<div class="month" style="margin-top:14px">Embaixador na estrada (simulado)</div><ul class="panel bl">${emb.map(e => `<li><button class="br" type="button" data-emb="${esc(e.id)}" style="--c:var(--emb)"><span class="bi">${I.bus}</span>
+        <span><span class="ln">Embaixador ${fmt(e.dep)}</span><br><span class="dr">${esc(e.from)} → ${esc(e.to)}</span></span>
+        <span class="car"><span class="simt">SIMULADO</span><br><b>${Math.round(e.f * 100)}%</b></span>
+        <span class="at">chega por volta de ${fmt(e.dep + e.dur)} · faltam ${durTxt(e.left)}</span></button></li>`).join("")}</ul>` : ""));
+  },
+};
+
+/* ================================================================
+   MAPA
+   ================================================================ */
+const isDark = () => { const t = document.documentElement.dataset.theme; return t ? t === "dark" : !matchMedia("(prefers-color-scheme: light)").matches; };
+const MapV = {
+  map: null, tiles: null, tileDark: null, routes: {}, stopMk: {}, buses: new Map(), embLine: null, evLayer: null, you: null, youAcc: null, follow: null, sel: null, evSig: "",
+  mount() {
+    this.mounted = true;
+    if (!window.L) { $("#map").innerHTML = '<p class="empty" style="padding:120px 24px">Não consegui carregar o mapa. Verifique a internet e abra de novo.</p>'; return; }
+    const m = this.map = L.map("map", { zoomControl: false, preferCanvas: true }).setView([-32.09, -52.15], 12);
+    m.attributionControl.setPrefix(false); m.attributionControl.setPosition("bottomleft");
+    this.evLayer = L.layerGroup();
+    this.buildNet();
+    const ct = m.getContainer(), zc = () => ct.classList.toggle("z-lo", m.getZoom() < 14);
+    m.on("zoomend", zc); zc();
+    m.on("zoomstart", () => ct.classList.add("no-tr")); m.on("zoomend", () => setTimeout(() => ct.classList.remove("no-tr"), 60));
+    m.on("dragstart", () => { if (this.follow) { this.follow = null; toast("Parou de acompanhar o ônibus."); } });
+    $("#mFit").onclick = () => this.fitAll();
+    $("#mNear").onclick = () => locate(true);
+    $("#mChips").onclick = e => {
+      const b = e.target.closest(".fc"); if (!b) return;
+      if (b.dataset.k === "ev") { state.showEv = !state.showEv; store.set("showEv", state.showEv); }
+      else if (b.dataset.k === "emb") { state.showEmb = !state.showEmb; store.set("showEmb", state.showEmb); }
+      else { state.filter[b.dataset.k] = state.filter[b.dataset.k] === false; store.set("filter", state.filter); }
+      this.applyFilter(); this.update();
+    };
+    this.restyle(); this.applyFilter(); this.fitAll(true);
+    const re = () => this.restyle();
+    const mq = matchMedia("(prefers-color-scheme: light)"); if (mq.addEventListener) mq.addEventListener("change", re);
+    new MutationObserver(re).observe(document.documentElement, { attributes: true, attributeFilter: ["data-theme"] });
+    this.setYou();
+  },
+  buildNet() {
+    if (!this.map) return;
+    for (const k in this.routes) this.routes[k].remove();
+    for (const k in this.stopMk) this.stopMk[k].remove();
+    this.routes = {}; this.stopMk = {};
+    for (const ln of LINES) {
+      const g = L.layerGroup(); g._cases = []; g._lines = [];
+      for (const p of ln.pats) {
+        g._cases.push(L.polyline(p.pts, { weight: 10, opacity: .95, interactive: false, lineJoin: "round" }).addTo(g));
+        g._lines.push(L.polyline(p.pts, { weight: 4.5, opacity: 1, interactive: false, lineJoin: "round" }).addTo(g));
+      }
+      this.routes[ln.id] = g;
+    }
+    const busy = id => linesAt(id).length;
+    for (const id in STOPS) {
+      const major = busy(id) > 1;
+      const mk = L.circleMarker(STOPS[id].pos, { radius: major ? 7 : 5, weight: 3, fillOpacity: 1 }).addTo(this.map);
+      mk.on("click", () => focusStop(id));
+      mk.bindTooltip(shortName(id), { permanent: true, direction: "right", offset: [10, 0], className: "sl" + (major ? "" : " minor") });
+      this.stopMk[id] = mk;
+    }
+    this.restyle(); this.applyFilter();
+  },
+  buildEvents() {
+    if (!this.map) return;
+    const items = upcoming(new Date()).filter(e => e.pos), venues = (D.events && D.events.venues) || [];
+    const sig = items.map(e => e.id).join() + "|" + venues.map(v => v.id).join();
+    if (sig === this.evSig) return; this.evSig = sig;
+    this.evLayer.clearLayers();
+    for (const v of venues) if (v.pos) L.marker(v.pos, { icon: L.divIcon({ className: "ev-icon", iconSize: [30, 36], iconAnchor: [15, 36], html: `<div class="evp vn" style="--cc:var(--c-cult)"><b>${esc(v.name.slice(0, 2).toUpperCase())}</b><i></i></div>` }) })
+      .on("click", () => openVenue(v.id)).addTo(this.evLayer);
+    for (const e of items) {
+      const s = evStart(e);
+      L.marker(e.pos, { zIndexOffset: 100, icon: L.divIcon({ className: "ev-icon", iconSize: [34, 40], iconAnchor: [17, 40], html: `<div class="evp" style="--cc:var(--c-festa)"><b>${s.getDate()}<small>${MESES[s.getMonth()].toUpperCase()}</small></b><i></i></div>` }) })
+        .on("click", () => openEvent(e.id)).addTo(this.evLayer);
+    }
+  },
+  restyle() {
+    if (!this.map) return;
+    const dark = isDark();
+    if (!this.tiles) this.tiles = L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", { maxZoom: 19, attribution: "© OpenStreetMap" }).addTo(this.map);
+    if (this.tileDark !== dark) { this.map.getContainer().classList.toggle("tdark", dark); this.tileDark = dark; }
+    const bg = tok("--bg"), ink = tok("--ink"), panel = tok("--panel");
+    for (const ln of LINES) { const g = this.routes[ln.id]; if (!g) continue; g._cases.forEach(x => x.setStyle({ color: bg })); g._lines.forEach(x => x.setStyle({ color: col(ln.color) })); }
+    for (const id in this.stopMk) this.stopMk[id].setStyle(id === state.myStop ? { color: tok("--sign-ink"), fillColor: tok("--sign"), radius: 10 } : { color: ink, fillColor: panel, radius: linesAt(id).length > 1 ? 7 : 5 });
+    if (this.youAcc) this.youAcc.setStyle({ color: tok("--you"), fillColor: tok("--you") });
+  },
+  applyFilter() {
+    if (!this.map) return;
+    for (const ln of LINES) { const g = this.routes[ln.id]; if (g) state.filter[ln.id] !== false ? g.addTo(this.map) : g.remove(); }
+    state.showEv ? this.evLayer.addTo(this.map) : this.evLayer.remove();
+    const er = D.embLocal && D.embLocal.route;
+    if (er && !this.embLine) this.embLine = L.polyline(er.shape, { weight: 4, opacity: .8, dashArray: "2 8", lineCap: "round", interactive: false });
+    if (this.embLine) { this.embLine.setStyle({ color: tok("--emb") }); state.showEmb && intercity() ? this.embLine.addTo(this.map) : this.embLine.remove(); }
+    for (const id in this.stopMk) this.stopMk[id].bringToFront();
+    setHTML($("#mChips"), LINES.map(ln => `<button class="fc" type="button" data-k="${esc(ln.id)}" aria-pressed="${state.filter[ln.id] !== false}" style="--c:${cv(ln.color)}"><i></i>${esc(ln.code)}</button>`).join("") +
+      `<button class="fc" type="button" data-k="ev" aria-pressed="${state.showEv}" style="--c:var(--c-festa)"><i></i>Festas e eventos</button>` +
+      (intercity() ? `<button class="fc" type="button" data-k="emb" aria-pressed="${state.showEmb}" style="--c:var(--emb)"><i></i>Embaixador</button>` : ""));
+  },
+  fitAll(instant) {
+    if (!this.map) return;
+    const pts = LINES.length ? LINES.flatMap(l => l.pts) : ((D.events && D.events.venues) || []).filter(v => v.pos).map(v => v.pos);
+    if (pts.length > 1) this.map.fitBounds(L.latLngBounds(pts), { paddingTopLeft: [30, 110], paddingBottomRight: [70, 110], animate: !instant });
+  },
+  update() {
+    if (!this.map) return;
+    this.buildEvents();
+    const now = new Date(), seen = new Set(); let n = 0;
+    const list = Provider.buses(now).filter(b => state.filter[b.line.id] !== false);
+    if (state.showEmb && !liveOn()) for (const e of EmbSim.trips(now)) if (e.pos) list.push(e);
+    for (const b of list) {
+      if (!b.emb) n++;
+      seen.add(b.id); let mk = this.buses.get(b.id);
+      if (!mk) {
+        const c = b.emb ? "var(--emb)" : cv(b.line.color), lbl = b.emb ? "EMB" : esc(b.line.code);
+        mk = L.marker(b.pos, { zIndexOffset: 500, keyboard: false, title: b.sim ? "SIMULADO: posição estimada, não é o GPS real" : "", icon: L.divIcon({ className: "bus-icon", iconSize: [34, 34], html: `<div class="bm${b.sim ? " sim" : ""}${b.emb ? " emb" : ""}" style="--c:${c}"><div class="hd"></div><b>${lbl}</b></div>` }) }).addTo(this.map);
+        mk.on("click", () => b.emb ? openEmbBus(b.id) : openBus(b.id));
+        this.buses.set(b.id, mk);
+      } else mk.setLatLng(b.pos);
+      const el = mk.getElement();
+      if (el) { el.querySelector(".hd").style.transform = `rotate(${(+b.hd || 0).toFixed(0)}deg)`; el.querySelector(".bm").classList.toggle("sel", this.sel === b.id); el.querySelector(".bm").classList.toggle("old", (gpsAge(b) || 0) > 90); }
+    }
+    for (const [k, mk] of this.buses) if (!seen.has(k)) { mk.remove(); this.buses.delete(k); }
+    $("#mCount").textContent = liveOn() ? n + " ônibus no GPS" : LINES.length ? n + " ônibus SIMULADOS" : "Aguardando dados oficiais";
+    const sb = $("#mSim"), showSim = !liveOn() && (LINES.length || list.length);
+    sb.hidden = !showSim; if (showSim) setHTML(sb, `<b>SIMULADO</b><span>${D.simLines ? "Rede e horários estimados." : "Posição estimada pela tabela."} Não é o rastreador real.</span>`);
+    if (this.follow) {
+      const mk = this.buses.get(this.follow), sh = $(".sheet")?.offsetHeight || 0;
+      if (mk) this.map.panInside(mk.getLatLng(), { paddingTopLeft: [60, 140], paddingBottomRight: [80, sh + 130], animate: true });
+      else { this.follow = null; toast(liveOn() ? "O ônibus saiu do GPS." : "Essa viagem simulada terminou."); }
+    }
+  },
+  setYou() {
+    if (!this.map || !state.me) return;
+    if (!this.you) {
+      this.youAcc = L.circle(state.me.pos, { radius: state.me.acc, weight: 1, color: tok("--you"), fillColor: tok("--you"), fillOpacity: .1, interactive: false }).addTo(this.map);
+      this.you = L.marker(state.me.pos, { zIndexOffset: 800, keyboard: false, icon: L.divIcon({ className: "you-icon", iconSize: [22, 22], html: '<div class="youm"></div>' }) }).addTo(this.map);
+    } else { this.you.setLatLng(state.me.pos); this.youAcc.setLatLng(state.me.pos).setRadius(state.me.acc); }
+  },
+};
+function flyTo(points, maxZoom = 16) {
+  if (!MapV.map || !points.length) return;
+  requestAnimationFrame(() => {
+    const sh = $(".sheet")?.offsetHeight || 0;
+    MapV.map.flyToBounds(L.latLngBounds(points), { paddingTopLeft: [40, 120], paddingBottomRight: [70, sh + 110], maxZoom, duration: .6 });
+  });
+}
+function focusLine(id) {
+  state.filter[id] = true; store.set("filter", state.filter);
+  if (!MapV.map) return; MapV.applyFilter(); MapV.update();
+  const ln = LINES.find(l => l.id === id); if (ln) flyTo(ln.pts, 14);
+}
+function focusStop(id) {
+  if (!STOPS[id]) return;
+  openStop(id); const pts = [STOPS[id].pos]; if (state.me && dist(state.me.pos, STOPS[id].pos) < 5) pts.push(state.me.pos);
+  flyTo(pts);
+}
+function followBus(id) {
+  const b = Provider.buses(new Date()).find(x => x.id === id); if (!b) return;
+  state.filter[b.line.id] = true; store.set("filter", state.filter);
+  go("mapa"); if (!MapV.map) return;
+  MapV.applyFilter(); MapV.follow = id; openBus(id);
+  toast(b.sim ? "Acompanhando o ônibus SIMULADO. Arraste o mapa para parar." : "Acompanhando o carro " + b.car + ". Arraste o mapa para parar.");
+}
+
+/* ================================================================
+   GAVETAS
+   ================================================================ */
+let sheetKind = null, sheetId = null;
+function closeSheet() { $("#layer").innerHTML = ""; sheetKind = sheetId = null; if (MapV.sel) { MapV.sel = null; MapV.update(); } }
+function openSheet(html, scrim) {
+  $("#layer").innerHTML = (scrim ? '<div class="scrim" id="scrim"></div>' : "") +
+    `<div class="sheet" role="dialog" aria-modal="${scrim}"><button class="sx" type="button" id="sx" aria-label="Fechar">${I.x}</button>${html}</div>`;
+  if (scrim) $("#scrim").onclick = closeSheet;
+  $("#sx").onclick = closeSheet;
+}
+function stopBody(id, now) { const r = pickRows(Provider.arrivals(id, now), 5); return r.length ? r.map(a => rowHTML(a, now)).join("") : noBusHTML(id, now); }
+function openStop(id) {
+  MapV.sel = null; sheetKind = "stop"; sheetId = id;
+  const now = new Date(), d = state.me ? dist(state.me.pos, STOPS[id].pos) : null;
+  openSheet(`<div class="eyebrow">Parada · ${linesAt(id).map(l => esc(l.code)).join(" · ")}</div><h3>${esc(stopName(id))}</h3>
+    ${d != null ? `<p class="note">${km(d)} de você · uns ${walkMin(d)} min a pé</p>` : ""}
+    <ul class="rows" id="shRows">${stopBody(id, now)}</ul>
+    <p class="note">${liveOn() ? "GPS = posição ao vivo do ônibus. Tabela = horário oficial." : D.simLines ? "SIMULADO: horários estimados, não oficiais. Não é o rastreador real." : "Horários da tabela oficial. O GPS ao vivo entra quando o rastreio for liberado."}</p>
+    <div class="sa"><button class="btn grow late" type="button" id="shLate">${I.clock} Vou me atrasar</button>${id === state.myStop ? '<button class="btn grow" type="button" disabled>É a sua parada</button>' : `<button class="btn pri grow" type="button" id="shSave">${I.star} Salvar como minha parada</button>`}</div>`, state.view !== "mapa");
+  const s = $("#shSave"); if (s) s.onclick = () => { setMyStop(id); openStop(id); };
+  $("#shLate").onclick = () => openLate({ stop: id });
+}
+const nextsHTML = ahead => ahead.length ? ahead.map(s => `<li><i></i><span>${esc(stopName(s.id))}</span><span class="m">${s.eta < 1 ? "agora" : Math.round(s.eta) + " min"}</span></li>`).join("") : '<li class="empty">Chegando no ponto final.</li>';
+function busMeta(b) {
+  if (b.sim) return `<span class="simt">SIMULADO</span> saída das ${fmt(b.dep)} · posição estimada, não é o GPS real`;
+  const age = gpsAge(b); return `Carro ${esc(b.car)}${age != null ? ` · GPS há ${age < 60 ? age + " s" : Math.round(age / 60) + " min"}` : ""}`; }
+function openBus(id) {
+  const now = new Date(), b = Provider.buses(now).find(x => x.id === id); if (!b) return;
+  sheetKind = "bus"; sheetId = id; MapV.sel = id;
+  const following = MapV.follow === id;
+  openSheet(`<div class="eyebrow" id="shMeta">${busMeta(b)}</div>
+    <h3><span class="chip" style="--c:${cv(b.line.color)}">${esc(b.line.code)}</span> ${esc(b.line.name)}</h3>
+    <p class="note">Indo para <b style="color:var(--ink)">${esc(b.pat.dest)}</b> · <span id="shWhere">${esc(busWhere(b, now).text)}</span></p>
+    <ul class="nexts" id="shNexts" style="--c:${cv(b.line.color)}">${nextsHTML(Live.ahead(b, +now).slice(0, 6))}</ul>
+    ${b.sim ? `<p class="note">${simNote()}</p>` : ""}
+    <div class="sa"><button class="btn grow ${following ? "pri" : ""}" type="button" id="shFollow">${following ? "Acompanhando" : "Acompanhar no mapa"}</button></div>`, state.view !== "mapa");
+  $("#shFollow").onclick = () => { if (state.view !== "mapa") { followBus(id); return; } MapV.follow = id; openBus(id); };
+  MapV.update();
+  if (MapV.map && state.view === "mapa") flyTo([b.pos], 15);
+}
+function embBusHTML(e) {
+  return `<div class="eyebrow" style="color:var(--warn)">SIMULADO · não é o rastreador real</div>
+    <h3><span class="chip" style="--c:var(--emb)">EMB</span> Embaixador das ${fmt(e.dep)}</h3>
+    <p class="note">${esc(e.from)} → <b style="color:var(--ink)">${esc(e.to)}</b>${e.n > 1 ? ` · ${e.n} ônibus neste horário` : ""}</p>
+    <div class="eroad"><div class="bar"><i style="width:${(e.f * 100).toFixed(1)}%"></i><b style="left:${(e.f * 100).toFixed(1)}%"></b></div>
+      <div class="note" style="display:flex;justify-content:space-between"><span>${fmt(e.dep)} saída</span><span>chega ~${fmt(e.dep + e.dur)}</span></div></div>
+    <p class="note">Faltam uns ${durTxt(e.left)}. A posição é calculada pelo horário de saída e pela duração da viagem informados pela empresa: trânsito e paradas no caminho não entram na conta.</p>`;
+}
+function openEmbBus(id) {
+  const e = EmbSim.trips(new Date()).find(x => x.id === id); if (!e) { toast("Essa viagem já terminou."); return; }
+  sheetKind = "emb"; sheetId = id;
+  openSheet(`<div id="shEmb">${embBusHTML(e)}</div><div class="sa"><button class="btn grow" type="button" id="shEmbTab">Ver horários do Embaixador</button></div>`, state.view !== "mapa");
+  $("#shEmbTab").onclick = () => go("embaixador");
+  if (MapV.map && state.view === "mapa" && e.pos) flyTo([e.pos], 12);
+}
+
+/* ---------------- Vou me atrasar ----------------
+   Quanto tempo você ainda tem para sair e pegar o ônibus: tempo de caminhada até a parada
+   (pelo seu GPS ou pelo tempo que você informar) + uma folga, contra a hora prevista do ônibus. */
+const late = Object.assign({ mode: "gps", walk: 8, margin: 2 }, store.get("late", {}));
+const saveLate = () => store.set("late", { mode: late.mode, walk: late.walk, margin: late.margin });
+let lateTarget = null;
+function lateTargetInfo(tg, now) {
+  if (tg.stop) {
+    if (!STOPS[tg.stop]) return null;
+    const rows = Provider.arrivals(tg.stop, now, 240).map(a => ({ eta: a.eta, chip: `<span class="chip" style="--c:${cv(a.line.color)}">${esc(a.line.code)}</span>`,
+      what: `→ ${esc(a.pat.dest)}`, sub: a.live ? '<span class="gps">GPS</span> ao vivo' : D.simLines ? '<span class="simt">SIMULADO</span> estimado' : "tabela oficial" }));
+    return { name: stopName(tg.stop), pos: STOPS[tg.stop].pos, rows };
+  }
+  const ic = intercity(); if (!ic) return null;
+  const t = nowMin(now), pt = D.embLocal && D.embLocal.route && D.embLocal.route.points[embPts[tg.emb]];
+  const rows = [...embList(ic, tg.emb, dayKey(now)), ...embList(ic, tg.emb, dayKey(addDays(now, 1))).map(x => ({ ...x, dep: x.dep + 1440 }))]
+    .filter(x => x.dep >= t - 15).map(x => ({ eta: x.dep - t, chip: '<span class="chip" style="--c:var(--emb)">EMB</span>', what: `${fmt(x.dep)} → ${esc(ic.dirs[tg.emb].to || "")}`, sub: "horário oficial" }));
+  return { name: ic.dirs[tg.emb].where, pos: pt ? pt.pos : null, rows };
+}
+function lateWalk(info) {
+  if (late.mode === "gps" && state.me && info.pos) {
+    const d = dist(state.me.pos, info.pos);
+    if (d <= 8) return { min: Math.max(1, Math.ceil(d * 1.3 / 4.8 * 60)), how: `${km(d)} em linha reta, uns ${km(d * 1.3)} pelas ruas, a 4,8 km/h` };
+  }
+  return { min: late.walk, how: late.mode === "gps" ? (state.me ? "você está longe daqui; usando o tempo que você informou" : "sem GPS agora; usando o tempo que você informou") : "tempo que você informou" };
+}
+const mmss = m => { const s = Math.max(0, Math.floor(m * 60)); return Math.floor(s / 60) + ":" + pad(s % 60); };
+function lateCtlHTML() {
+  return `<div class="seg" role="group" aria-label="Tempo até a parada"><button type="button" data-lm="gps" aria-pressed="${late.mode === "gps"}">Pelo meu GPS</button><button type="button" data-lm="manual" aria-pressed="${late.mode === "manual"}">Eu digo o tempo</button></div>
+    <div class="stp"><span>Tempo de casa até a parada</span><span style="display:flex;gap:8px;align-items:center"><button type="button" data-ls="walk" data-d="-1" aria-label="Menos 1 minuto">−</button><span class="v">${late.walk} min</span><button type="button" data-ls="walk" data-d="1" aria-label="Mais 1 minuto">+</button></span></div>
+    <div class="stp"><span>Folga de segurança</span><span style="display:flex;gap:8px;align-items:center"><button type="button" data-ls="margin" data-d="-1" aria-label="Menos 1 minuto">−</button><span class="v">${late.margin} min</span><button type="button" data-ls="margin" data-d="1" aria-label="Mais 1 minuto">+</button></span></div>`;
+}
+function lateBody(now) {
+  const info = lateTargetInfo(lateTarget, now);
+  if (!info) return '<p class="note">Sem horários para esta parada agora.</p>';
+  const w = lateWalk(info), need = w.min + late.margin;
+  const all = info.rows.map(r => {
+    const leave = r.eta - need;
+    const st = leave >= 1 ? { c: leave <= 5 ? "warn" : "ok", t: `saia em ${Math.floor(leave)} min`, s: `até ${fmt(nowMin(now) + leave)}` }
+      : leave >= 0 ? { c: "warn", t: "saia agora", s: "sem perder tempo" }
+      : leave >= -late.margin ? { c: "bad", t: "corre!", s: "só sem a folga" }
+      : { c: "bad", t: "não dá mais", s: r.eta < 0 ? "já passou" : "a pé não chega", gone: true };
+    return { ...r, leave, st };
+  });
+  // os 2 últimos que já não dá + os 6 primeiros que ainda dá tempo
+  const ok = all.filter(r => !r.st.gone), rows = [...all.filter(r => r.st.gone).slice(-2), ...ok.slice(0, 6)];
+  const best = rows.find(r => r.leave >= -late.margin);
+  const big = best ? (best.leave >= 0
+      ? `<div class="lt-big ${best.leave <= 5 ? "warn" : "ok"}"><div class="eyebrow">Você ainda tem</div><div class="n">${mmss(best.leave)}</div><div class="note">para sair e pegar o ${best.chip} ${best.what} · sai até ${fmt(nowMin(now) + best.leave)}</div></div>`
+      : `<div class="lt-big bad"><div class="eyebrow">Atrasado</div><div class="n">CORRE!</div><div class="note">Só pega o ${best.chip} ${best.what} saindo agora e sem folga.</div></div>`)
+    : `<div class="lt-big bad"><div class="eyebrow">Não dá mais</div><div class="n">—</div><div class="note">Nenhum ônibus das próximas 4 horas dá tempo a pé.</div></div>`;
+  return `${big}<p class="note">Caminhada: <b style="color:var(--ink)">${w.min} min</b> (${esc(w.how)}) + folga ${late.margin} min.</p>
+    <ul class="lt-rows">${rows.map(r => `<li class="${r.st.gone ? "gone" : ""}">${r.chip}<div><div>${r.what}</div><div class="note">${r.sub} · ${r.eta < 1 ? "agora" : r.eta >= 60 ? "às " + fmt(nowMin(now) + r.eta) : "em " + Math.floor(r.eta) + " min"}</div></div>
+      <div class="st ${r.st.c}">${r.st.t}<br><span class="note">${r.st.s}</span></div></li>`).join("")}</ul>
+    ${(!lateTarget.stop || !liveOn()) ? `<p class="note">${lateTarget.stop ? simNote() : "Horários oficiais do Embaixador; a hora real de passagem pode variar."} Na dúvida, saia antes.</p>` : ""}`;
+}
+function openLate(tg) {
+  if (!tg || (tg.stop && !STOPS[tg.stop])) return;
+  lateTarget = tg; sheetKind = "late"; sheetId = null;
+  if (late.mode === "gps" && !state.me) locate(false);
+  const info = lateTargetInfo(tg, new Date());
+  openSheet(`<div class="eyebrow">Vou me atrasar</div><h3>${esc(info ? info.name : "")}</h3><div class="lt-ctl" id="ltCtl">${lateCtlHTML()}</div><div id="ltBody">${lateBody(new Date())}</div>`, true);
+  $("#ltCtl").onclick = e => {
+    const m = e.target.closest("[data-lm]"), s = e.target.closest("[data-ls]");
+    if (m) { late.mode = m.dataset.lm; if (late.mode === "gps" && !state.me) locate(false); }
+    if (s) { const k = s.dataset.ls; late[k] = Math.max(k === "walk" ? 1 : 0, Math.min(k === "walk" ? 90 : 15, late[k] + +s.dataset.d)); if (k === "walk" && late.mode === "gps" && !state.me) late.mode = "manual"; }
+    if (m || s) { saveLate(); setHTML($("#ltCtl"), lateCtlHTML()); setHTML($("#ltBody"), lateBody(new Date())); }
+  };
+}
+const findEvent = id => ((D.events && D.events.items) || []).find(x => x.id === id);
+function openEvent(id) {
+  const e = findEvent(id); if (!e) return;
+  MapV.sel = null; sheetKind = "event"; sheetId = id;
+  const now = new Date(), s = evStart(e), en = e.end ? new Date(e.end) : null, bt = busTo(e.pos);
+  const when = `${dayLabel(s, now)}${e.hasTime ? " · " + hhmm(s) : ""}${en ? (dayDiff(s, en) === 0 ? " às " + hhmm(en) : ` até ${dayLabel(en, now).toLowerCase()} ${hhmm(en)}`) : ""}`;
+  const r = bt ? pickRows(Provider.arrivals(bt.st, now), 2) : [];
+  const links = [e.source, ...(e.also || [])].filter(x => x && x.url);
+  openSheet(`${e.image ? `<img class="evimg" src="${esc(e.image)}" alt="">` : ""}<div class="eyebrow" style="color:var(--c-festa)">${esc(evWhen(e, now))}</div><h3>${esc(e.title)}</h3>
+    <dl class="kv"><dt>Quando</dt><dd>${esc(when)}${e.hasTime ? "" : " (horário não informado)"}</dd>${e.place ? `<dt>Onde</dt><dd>${esc(e.place)}${e.addr ? `<br><span class="note">${esc(e.addr)}</span>` : ""}</dd>` : ""}
+      ${bt ? `<dt>De ônibus</dt><dd>${bt.html}</dd>` : ""}<dt>Fonte</dt><dd>${srcTag(e.source, e.postedAt ? "publicado " + ago(e.postedAt) : "")}</dd></dl>
+    ${e.text ? `<p class="note evtx">${esc(e.text)}</p>` : ""}
+    ${r.length ? `<div class="eyebrow" style="margin-top:12px">Próximos ônibus nessa parada</div><ul class="rows">${r.map(a => rowHTML(a, now)).join("")}</ul>` : ""}
+    <div class="sa">${links.map((l, i) => extA(l.url, "Ver no " + (SRC_NAMES[l.kind] || l.name), i ? "btn" : "btn pri grow")).join("")}
+      ${e.pos ? `<button class="btn" type="button" id="shEvMap">${I.map} Mapa</button>` : ""}</div>`, state.view !== "mapa");
+  const mb = $("#shEvMap"); if (mb) mb.onclick = () => { state.showEv = true; store.set("showEv", true); go("mapa"); if (!MapV.map) return; MapV.applyFilter(); MapV.update(); openEvent(id); flyTo(bt ? [e.pos, STOPS[bt.st].pos] : [e.pos], 16); };
+}
+function openVenue(id) {
+  const v = ((D.events && D.events.venues) || []).find(x => x.id === id); if (!v) return;
+  sheetKind = "venue"; sheetId = id;
+  const now = new Date(), bt = busTo(v.pos), evs = upcoming(now).filter(e => e.venue === id);
+  openSheet(`<div class="eyebrow" style="color:var(--c-cult)">${esc(v.kind || "Casa")}</div><h3>${esc(v.name)}</h3><p class="note">${esc(v.addr || "")}</p>
+    <dl class="kv">${bt ? `<dt>De ônibus</dt><dd>${bt.html}</dd>` : ""}<dt>Agenda</dt><dd>${evs.length ? evs.map(e => `<button class="link" type="button" data-ev="${esc(e.id)}">${esc(dayLabel(evStart(e), now))}: ${esc(e.title)}</button>`).join("<br>") : "nenhuma festa confirmada pelas fontes"}</dd></dl>
+    <div class="sa">${v.instagram ? extA("https://www.instagram.com/" + v.instagram + "/", "Instagram", "btn pri grow") : ""}
+      ${extA("https://www.google.com/maps/search/?api=1&query=" + encodeURIComponent(v.addr + ", Rio Grande - RS"), "Google Maps")}
+      ${bt ? `<button class="btn" type="button" id="shVnStop">Ver a parada</button>` : ""}</div>`, state.view !== "mapa");
+  $$(".sheet [data-ev]").forEach(b => b.onclick = () => openEvent(b.dataset.ev));
+  const sb = $("#shVnStop"); if (sb) sb.onclick = () => { go("mapa"); focusStop(bt.st); };
+}
+function openStopPicker() {
+  if (!LINES.length) return;
+  const ids = Object.keys(STOPS); if (state.me) ids.sort((a, b) => dist(state.me.pos, STOPS[a].pos) - dist(state.me.pos, STOPS[b].pos)); else ids.sort((a, b) => stopName(a).localeCompare(stopName(b), "pt"));
+  openSheet(`<h3>Escolha sua parada</h3><div class="sa"><button class="btn pri grow" type="button" id="pkGps">${I.pin} Usar a mais perto de mim</button></div>
+    <input class="pk-q" id="pkQ" type="search" placeholder="Procurar parada ou rua" aria-label="Procurar parada">
+    <ul class="sl-list" id="pkL">${ids.map(id => `<li data-n="${esc(stopName(id).toLowerCase())}"><button type="button" data-stop="${esc(id)}" class="${id === state.myStop ? "sel" : ""}"><span>${esc(stopName(id))}</span>
+      <span class="dd">${state.me ? km(dist(state.me.pos, STOPS[id].pos)) : linesAt(id).map(l => esc(l.code)).join(" ")}</span></button></li>`).join("")}</ul>`, true);
+  $("#pkGps").onclick = () => { closeSheet(); locate(true); };
+  $("#pkQ").oninput = e => { const q = e.target.value.trim().toLowerCase(); $$("#pkL li").forEach(li => li.hidden = q && !li.dataset.n.includes(q)); };
+  $("#pkL").onclick = e => { const b = e.target.closest("[data-stop]"); if (b) { setMyStop(b.dataset.stop); closeSheet(); } };
+}
+function setMyStop(id) {
+  state.myStop = id; store.set("myStop", id);
+  MapV.restyle(); toast("Sua parada agora é " + stopName(id));
+  if (state.view === "inicio") Inicio.update();
+}
+function openFontes() {
+  sheetKind = "fontes";
+  const st = D.status ? D.status.sources : [];
+  const lab = { ok: "ligada", erro: "com erro", desligada: "aguardando acesso", iniciando: "iniciando" };
+  openSheet(`<h3>Fontes dos dados</h3><p class="note">Tudo no app vem destas fontes. Quando uma fonte não está liberada, a tela correspondente avisa em vez de mostrar dados inventados.</p>
+    <ul class="srcl">${st.length ? st.map(s => `<li><span class="dot d-${esc(s.state)}"></span><div><b>${esc(s.label)}</b><br><span class="note">${esc(lab[s.state] || s.state)}${s.lastOk ? " · última leitura " + ago(s.lastOk) : ""}${s.state !== "ok" && s.error ? " · " + esc(s.error) : ""}</span></div></li>`).join("")
+      : `<li><span class="dot d-erro"></span><div><b>Servidor do app</b><br><span class="note">${D.online === false ? "sem conexão agora" : "carregando…"}</span></div></li>`}</ul>
+    <p class="note">Mapa: © colaboradores do OpenStreetMap.</p>`, true);
+}
+
+/* ================================================================
+   GPS
+   ================================================================ */
+let watchId = null;
+function locate(pick) {
+  if (!("geolocation" in navigator)) { toast("Este aparelho não informa a localização. Escolha a parada na lista."); return; }
+  toast("Procurando sua localização…");
+  navigator.geolocation.getCurrentPosition(p => {
+    gotPos(p);
+    if (pick && LINES.length) {
+      const id = nearestStop(state.me.pos), d = dist(state.me.pos, STOPS[id].pos);
+      if (d > 30) { toast("Você está longe das linhas (" + km(d) + "). Escolha a parada na lista."); return; }
+      setMyStop(id); if (state.view === "mapa") focusStop(id);
+    }
+    if (watchId == null) watchId = navigator.geolocation.watchPosition(gotPos, () => {}, { enableHighAccuracy: true, maximumAge: 10000 });
+  }, err => toast(err.code === 1 ? "O GPS está bloqueado para o app. Libere a localização nas configurações ou escolha a parada na lista."
+                                 : "Não consegui achar sua localização agora. Tente em lugar aberto ou escolha a parada na lista."),
+  { enableHighAccuracy: true, timeout: 12000, maximumAge: 15000 });
+}
+function gotPos(p) { state.me = { pos: [p.coords.latitude, p.coords.longitude], acc: p.coords.accuracy }; MapV.setYou(); }
+
+/* ================================================================
+   CIDADE — agenda, casas e prefeitura
+   ================================================================ */
+const FESTA_APPS = [
+  { name: "Cheers", sub: "Ingressos e listas", url: "https://cheers.com.br/" },
+  { name: "Sympla", sub: "Eventos em Rio Grande", url: "https://www.sympla.com.br/eventos/rio-grande-rs" },
+  { name: "Instagram", sub: "Perfis das casas", url: "https://www.instagram.com/" },
+];
+const Cidade = {
+  mount() {
+    $("#v-cidade").innerHTML = `<div class="wrap">${head("RG", "Cidade", "Festas, eventos e prefeitura")}
+      <div class="seg" role="group" aria-label="Seção" id="cSeg"></div><div class="chips" id="cChips" role="group" aria-label="Filtro"></div>
+      <div class="sec" id="cList"></div><p class="note" id="cNote"></p></div>`;
+    $("#cSeg").onclick = e => { const b = e.target.closest("[data-t]"); if (b) { state.cidTab = b.dataset.t; this.update(); $("#v-cidade").scrollTop = 0; } };
+    $("#cChips").onclick = e => { const b = e.target.closest("[data-k]"); if (b) { state.prefKind = b.dataset.k; this.update(); } };
+    $("#cList").onclick = e => {
+      const b = e.target.closest("[data-ev]"); if (b) return openEvent(b.dataset.ev);
+      const v = e.target.closest("[data-venue]"); if (v) return openVenue(v.dataset.venue);
+      if (e.target.closest("#cRe")) { loadCity(); toast("Atualizando…"); }
+    };
+    this.mounted = true;
+  },
+  update() {
+    const now = new Date(), t = state.cidTab, items = upcoming(now), news = (D.news && D.news.items) || [];
+    const avs = news.filter(n => n.kind === "aviso" && n.date && Date.now() - new Date(n.date) < 7 * 864e5).length;
+    setHTML($("#cSeg"), `<button type="button" data-t="agenda" aria-pressed="${t === "agenda"}">Agenda</button>
+      <button type="button" data-t="casas" aria-pressed="${t === "casas"}">Casas</button>
+      <button type="button" data-t="prefeitura" aria-pressed="${t === "prefeitura"}">Prefeitura ${avs ? `<span class="badge">${avs}</span>` : ""}</button>`);
+    $("#cChips").hidden = t !== "prefeitura";
+    const upd = (lbl, at) => `<div class="month" style="display:flex;justify-content:space-between;align-items:center;gap:8px"><span>${lbl}</span>
+      <button class="btn" type="button" id="cRe" style="padding:6px 10px;font-size:12px">Atualizar</button></div>${at ? `<p class="note">Atualizado ${ago(at)}.</p>` : ""}`;
+    if (t === "agenda") {
+      let html = upd("Próximos dias", D.events && D.events.at), last = "";
+      for (const e of items) {
+        const key = dayLabel(evStart(e), now);
+        if (key !== last) { html += `<div class="month">${esc(key)}</div>`; last = key; }
+        html += evCard(e, now);
+      }
+      if (!items.length) html += waitBox("Nenhuma festa confirmada ainda", D.events ? "A agenda só mostra festas com data confirmada por uma fonte (Instagram das casas, Sympla, Cheers ou prefeitura). Assim que uma for confirmada, ela aparece aqui." : "Carregando…");
+      const pe = (D.events && D.events.news) || [];
+      if (pe.length) html += `<div class="month">Programação divulgada pela prefeitura</div>` + pe.slice(0, 6).map(n => newsCard({ ...n, url: n.source.url, date: n.postedAt, summary: n.text, kind: "evento" })).join("");
+      setHTML($("#cList"), html);
+      setHTML($("#cNote"), "Cada festa mostra de onde veio a informação. Toque para abrir o post ou a página do ingresso.");
+    } else if (t === "casas") {
+      const venues = (D.events && D.events.venues) || [];
+      setHTML($("#cList"), `<div class="month">Onde mais procurar</div><div class="apps">${FESTA_APPS.map(a => `<a class="panel ap" href="${a.url}" target="_blank" rel="noopener"><b>${esc(a.name)} ${I.ext}</b><span>${esc(a.sub)}</span></a>`).join("")}</div>
+        <div class="month">Casas</div>` + (venues.length ? venues.map(v => {
+          const evs = items.filter(e => e.venue === v.id), bt = busTo(v.pos);
+          return `<article class="panel cs" style="--cc:var(--c-cult)"><button type="button" class="h" data-venue="${esc(v.id)}"><div class="lg">${esc(v.name.slice(0, 2).toUpperCase())}</div><div><div class="t">${esc(v.name)}</div><div class="p">${esc(v.kind || "")} · ${esc(v.addr || "")}</div></div></button>
+            ${evs.length ? evs.slice(0, 3).map(e => `<button type="button" class="link" data-ev="${esc(e.id)}">${esc(dayLabel(evStart(e), now))}: ${esc(e.title)}</button>`).join("") : '<div class="p">Nenhuma festa confirmada pelas fontes.</div>'}
+            ${bt ? `<div class="p" style="color:var(--ink)">De ônibus: ${bt.html}</div>` : ""}
+            <div class="sa">${v.instagram ? extA("https://www.instagram.com/" + v.instagram + "/", "Instagram") : ""}<button class="btn" type="button" data-venue="${esc(v.id)}">${I.map} Detalhes</button></div></article>`;
+        }).join("") : waitBox("Carregando casas…", "")));
+      setHTML($("#cNote"), "As festas das casas entram sozinhas quando a casa tem Instagram profissional ligado ao app ou token do Sympla, ou quando alguém põe a festa, com o link da fonte, no arquivo data/festas.json do GitHub.");
+    } else {
+      const k = state.prefKind;
+      setHTML($("#cChips"), [["todas", "Tudo"], ["aviso", "Avisos"], ["evento", "Eventos"], ["noticia", "Notícias"]].map(([v, l]) => `<button class="fc" type="button" data-k="${v}" aria-pressed="${k === v}">${l}</button>`).join(""));
+      const list = news.filter(n => k === "todas" || n.kind === k);
+      setHTML($("#cList"), upd("Site da prefeitura", D.news && D.news.at) + (list.length ? list.slice(0, 30).map(newsCard).join("")
+        : waitBox(news.length ? "Nada nesta categoria agora" : "Notícias da prefeitura", news.length ? "" : D.errors.news && !Fallback.busy ? "Não consegui ler as notícias de riogrande.rs.gov.br. Confira a internet e toque em Atualizar." + (D.newsDiag && D.newsDiag.length ? " Resposta do site: " + esc(D.newsDiag.join(" · ")) : "") : "Lendo as notícias no site oficial…")));
+      setHTML($("#cNote"), "Lido direto de riogrande.rs.gov.br. Avisos são notícias sobre trânsito, obras, ônibus e Defesa Civil.");
+    }
+  },
+};
+
+/* ================================================================
+   EMBAIXADOR
+   ================================================================ */
+function embNext(ic, dir, now) { const t = nowMin(now), x = embList(ic, dir, dayKey(now)).find(d => d.dep >= t - 0.5); return x ? { dep: x.dep, eta: x.dep - t } : null; }
+const durTxt = m => { m = Math.floor(m); return m < 60 ? m + " min" : Math.floor(m / 60) + " h " + pad(m % 60); };
+const Emb = {
+  mount() {
+    $("#v-embaixador").innerHTML = `<div class="wrap" id="eWrap"></div>`;
+    $("#eWrap").onclick = e => {
+      const d = e.target.closest("[data-dir]"); if (d) { state.embDir = d.dataset.dir; store.set("embDir", state.embDir); this.update(); }
+      const y = e.target.closest("[data-day]"); if (y) { state.embDay = y.dataset.day; this.update(); }
+      const r = e.target.closest("[data-emb]"); if (r) openEmbBus(r.dataset.emb);
+      if (e.target.closest("#eLate")) openLate({ emb: state.embDir });
+      if (e.target.closest("#eMap")) { state.showEmb = true; store.set("showEmb", true); go("mapa"); if (MapV.map) { MapV.applyFilter(); MapV.update(); const er = D.embLocal && D.embLocal.route; if (er) flyTo(er.shape, 12); } }
+    };
+    this.mounted = true;
+  },
+  update() {
+    const ic = intercity();
+    const top = head("EMB", "Embaixador", ic ? `Rio Grande ⇄ Pelotas · cerca de ${ic.duration} min` : "Rio Grande ⇄ Pelotas", "background:var(--emb);color:#fff;font-size:13px");
+    if (!ic) { setHTML($("#eWrap"), top + waitBox("Horários oficiais ainda não cadastrados", D.online === false ? "Sem conexão com o servidor do app agora." : "Os horários do Embaixador entram aqui pelo painel, sempre com o link da fonte oficial. Até lá, confirme na rodoviária ou com a empresa.")); return; }
+    const now = new Date(), today = dayKey(now), day = state.embDay || today, R = ic.dirs[state.embDir], all = embList(ic, state.embDir, day), list = all.map(x => x.dep), t = nowMin(now);
+    const isToday = day === today, nxt = isToday ? list.find(d => d >= t - 0.5) : null;
+    const tom0 = embList(ic, state.embDir, dayKey(addDays(now, 1)))[0], tom = tom0 ? fmt(tom0.dep) : null;
+    const road = EmbSim.trips(now).filter(e => e.dir === state.embDir);
+    const when = ic.checkedAt || ic.updatedAt;
+    setHTML($("#eWrap"), top + `<div class="seg" role="group" aria-label="Sentido"><button type="button" data-dir="ida" aria-pressed="${state.embDir === "ida"}">Rio Grande → Pelotas</button><button type="button" data-dir="volta" aria-pressed="${state.embDir === "volta"}">Pelotas → Rio Grande</button></div>
+      <div class="panel board">${isToday ? (nxt != null
+        ? `<div><div class="eyebrow">Próximo · ${esc(R.where)}</div><div class="big">${fmt(nxt)}</div></div><div class="in">${nxt - t < 1 ? "SAINDO" : "EM " + durTxt(nxt - t).toUpperCase()}</div>`
+        : `<div><div class="eyebrow">Hoje</div><div style="font-size:18px;font-weight:600">Sem mais saídas hoje.</div></div><div class="in">${tom ? "AMANHÃ " + tom : ""}</div>`)
+        : `<div><div class="eyebrow">${DAYNAMES[day]} · ${esc(R.where)}</div><div style="font-size:18px;font-weight:600">${list.length ? `${list.length} saídas, de ${fmt(list[0])} a ${fmt(list[list.length - 1])}` : "Sem saídas"}</div></div>`}</div>
+      <div class="acts" style="padding:0"><button class="btn grow late" type="button" id="eLate">${I.clock} Vou me atrasar</button><button class="btn grow" type="button" id="eMap">${I.map} Ver no mapa</button></div>
+      <div class="month">Na estrada agora <span class="simt">SIMULADO</span></div>
+      <div class="panel eroad">${road.length ? road.map(e => `<button type="button" class="r link" data-emb="${esc(e.id)}" style="text-align:left;color:var(--ink)"><div style="display:flex;justify-content:space-between;gap:8px"><b>Saída ${fmt(e.dep)}${e.n > 1 ? ` · ${e.n} ônibus` : ""}</b><span class="note">chega ~${fmt(e.dep + e.dur)}</span></div>
+        <div class="bar"><i style="width:${(e.f * 100).toFixed(1)}%"></i><b style="left:${(e.f * 100).toFixed(1)}%"></b></div></button>`).join("") : '<p class="note" style="margin:0">Nenhum Embaixador na estrada agora neste sentido.</p>'}
+        <p class="note" style="margin:0">Posição calculada pelo horário de saída e pela duração da viagem. Não é o rastreador real.</p></div>
+      <div class="chips" role="group" aria-label="Dia">${["u", "s", "d"].map(k => `<button class="fc" type="button" data-day="${k}" aria-pressed="${k === day}">${DAYNAMES[k]}${k === today ? " · hoje" : ""}</button>`).join("")}</div>
+      <div class="times">${all.map(x => `<div class="time${isToday && x.dep < t - 0.5 ? " past" : ""}${x.dep === nxt ? " next" : ""}" title="${x.dur} min de viagem">${fmt(x.dep)}${x.n > 1 ? `<small style="display:block;font-size:10px">${x.n} ônibus</small>` : ""}</div>`).join("")}</div>
+      <p class="note">Fonte: ${extA(ic.sourceUrl, esc(ic.sourceName || "horário oficial"), "link")}${when ? ` · conferido em ${new Date(when).toLocaleDateString("pt-BR")}` : ""}. Viagem de uns ${all[0] ? all[0].dur : ic.duration} min. Confira na rodoviária em feriados.</p>`);
+  },
+};
+
+/* ================================================================
+   NAVEGAÇÃO, ATUALIZAÇÃO E RELÓGIO
+   ================================================================ */
+const VIEWS = { inicio: Inicio, onibus: Onibus, mapa: MapV, cidade: Cidade, embaixador: Emb };
+function go(v, fromHash) {
+  if (v === "agora") v = "inicio";
+  if (!VIEWS[v]) v = "inicio";
+  if (state.view !== v) closeSheet();
+  state.view = v;
+  if (v !== "mapa") MapV.follow = null;
+  for (const name in VIEWS) { $("#v-" + name).hidden = name !== v; $("#t-" + name).setAttribute("aria-selected", name === v); }
+  const V = VIEWS[v]; if (!V.mounted) V.mount();
+  if (v === "mapa" && MapV.map) MapV.map.invalidateSize();
+  V.update(); tickClock();
+  if (!fromHash && location.hash !== "#" + v) { try { history.replaceState(null, "", "#" + v); } catch { location.hash = v; } }
+}
+function remountAll() { fixMyStop(); if (Inicio.mounted) Inicio.mountLines(); MapV.buildNet(); if (MapV.map) MapV.fitAll(true); refreshAll(); }
+function refreshAll() { if (state.view) VIEWS[state.view].update(); }
+function tickClock() { const s = fmt(nowMin(new Date())); $$(".ck").forEach(e => e.textContent = s); }
+$$(".tab").forEach(b => b.onclick = () => go(b.dataset.v));
+document.addEventListener("click", e => { if (e.target.closest("[data-fontes]")) openFontes(); });
+addEventListener("hashchange", () => go(location.hash.slice(1), true));
+addEventListener("keydown", e => {
+  if (e.key === "Escape") closeSheet();
+  if ((e.key === "Enter" || e.key === " ") && e.target.classList?.contains("lc")) { e.preventDefault(); e.target.click(); }
+});
+setInterval(() => {
+  if (document.hidden) return;
+  tickClock();
+  VIEWS[state.view].update();
+  const now = new Date();
+  if (sheetKind === "stop") setHTML($("#shRows"), stopBody(sheetId, now));
+  if (sheetKind === "late") setHTML($("#ltBody"), lateBody(now));
+  if (sheetKind === "emb") { const e = EmbSim.trips(now).find(x => x.id === sheetId); if (e) setHTML($("#shEmb"), embBusHTML(e)); }
+  if (sheetKind === "bus") {
+    const b = Provider.buses(now).find(x => x.id === sheetId);
+    if (b) { setHTML($("#shNexts"), nextsHTML(Live.ahead(b, +now).slice(0, 6))); const w = $("#shWhere"); if (w) w.textContent = busWhere(b, now).text; setHTML($("#shMeta"), busMeta(b)); }
+  }
+}, 1000);
+// rastreio a cada 10 s, cidade a cada 5 min, linhas a cada 6 h e quando o app volta para a frente
+setInterval(() => { if (!document.hidden) loadLive(); }, 10e3);
+setInterval(() => { if (!document.hidden) loadCity(); }, 5 * 60e3);
+setInterval(() => { if (!document.hidden) loadBundle(); }, 6 * 3600e3);
+document.addEventListener("visibilitychange", () => { if (!document.hidden) { loadLive(); if (Date.now() - (D._cityAt || 0) > 60e3) { D._cityAt = Date.now(); loadCity(); } } });
+go(location.hash.slice(1) || "inicio", true);
+loadLocal().then(() => { if (state.view === "mapa") MapV.applyFilter(); return loadBundle(); }).then(loadLive); loadCity();
+</script>

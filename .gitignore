@@ -1,0 +1,8 @@
+node_modules/
+.env
+apk/www/
+apk/android/app/build/
+apk/android/build/
+apk/android/.gradle/
+apk/android/local.properties
+*.log
